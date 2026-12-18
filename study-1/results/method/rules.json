@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "study": "delta-neutral funding-premium book, Hyperliquid",
+    "sealed_by": "DESIGN.md root seal dfd1e3c; effective amendments committed alone: 75af886 (A1), e97c389 (A2), 48c2e25 (A4), 1375190 (A5), acc3f4e (A6), a588132 (A7; A3 f9fbe2b VACATED by A7)",
+    "role": "machine-readable frozen rule set; the engine loads ALL policy parameters from this file"
+  },
+  "venue": {
+    "perp_venue": "hyperliquid",
+    "spot_custody": "off_venue",
+    "reserve_venue": "aave_v3_arbitrum_usdc",
+    "route": "aave_redeem -> arbitrum_usdc_transfer -> hl_bridge_credit"
+  },
+  "assets": {
+    "spot": ["ETH", "BTC"],
+    "perp_shorts": ["ETH", "BTC"],
+    "eth_floor": "steth_exchange_rate_marked_dated_apr",
+    "btc_floor": "none_zero_yield_disclosed"
+  },
+  "sizing": {
+    "always_on": true,
+    "deploy_fraction": 1.0,
+    "funding_gate": "none",
+    "short_notional_target_frac_nav": 0.45,
+    "short_notional_band_frac_nav": 0.05,
+    "split_target_eth": 0.5,
+    "split_band": 0.1
+  },
+  "capacity": {
+    "oi_frac_cap_k": 0.01,
+    "clip_usd_per_asset_per_hour": 100000.0
+  },
+  "margin_buffer": {
+    "maintenance_frac": 0.02,
+    "tail_gap_frac": 0.2945,
+    "headroom_mult": 1.5,
+    "topup_pad_frac_of_short": 0.01,
+    "trim_trigger_frac_of_short": 0.03,
+    "posted_margin_cap_frac_nav": 0.15,
+    "funding_cushion": 0.005,
+    "shortfall_trim_threshold": 0.95,
+    "note": "E_req = min(S*(g0+1.5*m*(1+g0)), cap) = min(S/3, 0.15*NAV); g0 saturates the 15%-NAV cap at the 45% target stack (SEAL-AMENDMENT-2). Trigger: top-up when E + in-flight < E_req (A2 rule restored by A7; A3 vacated). Sizing nets in-flight; credits capped at the posted-margin cap at landing (A7/R1-B02). funding_cushion basis: bounds one clip's execution costs (~0.16%) with ~3x margin; shortfall_trim_threshold sealed in A4."
+  },
+  "reserve": {
+    "target_frac_nav_range": [0.4, 0.45],
+    "note": "residual sink/source of the route; no separate rebalancing rule (C25)"
+  },
+  "risk": {
+    "lb_formula": "venue_equity + abs(net_delta_notional) + 0.5*short_notional",
+    "lb_cap_frac_nav": 0.4,
+    "drawdown_halt_frac": 0.08,
+    "halt_action": "full de-risk: flatten shorts, sell spot, withdraw venue equity to reserve",
+    "halt_rearm_fresh_hours": 168,
+    "deadman_stale_hours": 2,
+    "kill_switch": "manual",
+    "keys": "trade_only_no_withdrawal"
+  },
+  "costs": {
+    "perp_taker_fee_bps": 4.5,
+    "spot_cost_bps": 10.0,
+    "gas_usd_per_route_leg": 0.5,
+    "route_legs_per_topup": 3,
+    "liquidation_penalty_frac": 0.01,
+    "slippage": "dated daily depth curves, piecewise-linear nodes usd [0,1000,3000,10000,30000,100000], linear extrapolation beyond last node"
+  },
+  "route_latency_hours": {
+    "normal": 0,
+    "stressed": 2
+  },
+  "window": {
+    "start_utc": "2023-06-23T00:00:00Z",
+    "end_rule": "last complete hour common to funding and spot feeds at fetch time",
+    "resolution": "1h UTC"
+  },
+  "seed": 20230623,
+  "bootstrap": {
+    "paths": 1000,
+    "block_hours": 168,
+    "method": "circular_block_joint_row_resample"
+  },
+  "sizes_usd": [500000.0, 2000000.0, 5000000.0],
+  "operating_point_usd": 2000000.0,
+  "sensitivities": {
+    "n_stepdown_frac_nav": [0.3, 0.4],
+    "reserve_zero_yield": true,
+    "cost_doubling": true
+  }
+}

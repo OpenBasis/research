@@ -1,0 +1,198 @@
+{
+  "archived": {
+    "end": "2026-09-17T14:00:00Z",
+    "ending_difference_usd": 213162.13094967091,
+    "hours": 28383,
+    "reserve": {
+      "annualized": 0.04964611164692467,
+      "ending_usd": 2339970.795562147,
+      "gain_usd": 339970.79556214716,
+      "return": 0.1699853977810737,
+      "start_usd": 2000000.0
+    },
+    "start": "2023-06-23T00:00:00Z",
+    "strategy": {
+      "annualized": 0.07827307820093621,
+      "ending_usd": 2553132.926511818,
+      "gain_usd": 553132.9265118181,
+      "return": 0.27656646325590906,
+      "start_usd": 2000000.0
+    },
+    "strategy_minus_reserve_return_bp": 1065.8106547483537,
+    "streams_usd": {
+      "aave_reserve": 174282.25745631382,
+      "depeg": 0.0,
+      "funding": 370285.5135397712,
+      "gas": -7363.500000000966,
+      "perp_fees": -6685.564605343269,
+      "price_perp": -717312.3953733376,
+      "price_spot": 713216.0640545357,
+      "slippage": -464.5155470726495,
+      "spot_fees": -14851.998980026645,
+      "steth_floor": 42027.06596697816,
+      "venue_event": 0.0
+    }
+  },
+  "cash_and_inventory": {
+    "btc_short_notional": 535865.9168930443,
+    "eth_short_notional": 548006.9827845518,
+    "in_flight": 0.0,
+    "reserve": 1084428.3805874768,
+    "venue_equity": 372131.50201080745,
+    "wallet_btc_value": 536170.18677191,
+    "wallet_eth_value": 572545.0213063103
+  },
+  "change_in_overlap_usd": {
+    "aave_reserve": -0.003515572869218886,
+    "depeg": 0.0,
+    "funding": 0.13300621969392523,
+    "gas": 2.0372681319713593e-09,
+    "perp_fees": -6.772758206352592e-05,
+    "price_perp": 0.007065657409839332,
+    "price_spot": -0.02432009601034224,
+    "reserve": -0.01071170438081026,
+    "slippage": -2.013694029301405e-06,
+    "spot_fees": -0.00015056569827720523,
+    "steth_floor": 0.02007323066936806,
+    "strategy": 0.13208913384005427,
+    "venue_event": 0.0
+  },
+  "extension": {
+    "end": "2026-12-14T23:00:00Z",
+    "ending_difference_usd": 205413.3614767189,
+    "hours": 2121,
+    "reserve": {
+      "annualized": 0.03557808671290186,
+      "ending_usd": 2359861.7291997857,
+      "gain_usd": 19890.944349342957,
+      "return": 0.008500509697865422,
+      "start_usd": 2339970.784850443
+    },
+    "start": "2026-09-17T15:00:00Z",
+    "strategy": {
+      "annualized": 0.01978849253033621,
+      "ending_usd": 2565275.0906765047,
+      "gain_usd": 12142.032075552735,
+      "return": 0.00475573806647045,
+      "start_usd": 2553133.058600952
+    },
+    "strategy_minus_reserve_return_bp": -37.44771631394972,
+    "streams_usd": {
+      "aave_reserve": 8677.131321552675,
+      "depeg": 0.0,
+      "funding": 20218.6139300972,
+      "gas": -478.5,
+      "perp_fees": -418.5949660349288,
+      "price_perp": 580089.0095916918,
+      "price_spot": -598714.0968487966,
+      "slippage": -14.451246399141382,
+      "spot_fees": -930.5326339809108,
+      "steth_floor": 3713.4529274227098,
+      "venue_event": 0.0
+    }
+  },
+  "first_label": {
+    "passive_accrual_intervals": 30504,
+    "reserve_first_interest": 5.037781988969073,
+    "strategy_accrual_intervals": 30503,
+    "strategy_first_change": -7.892714148154482
+  },
+  "full": {
+    "end": "2026-12-14T23:00:00Z",
+    "ending_difference_usd": 205413.3614767189,
+    "hours": 30504,
+    "reserve": {
+      "annualized": 0.048661781855005026,
+      "ending_usd": 2359861.7291997857,
+      "gain_usd": 359861.72919978574,
+      "return": 0.17993086459989294,
+      "start_usd": 2000000.0
+    },
+    "start": "2023-06-23T00:00:00Z",
+    "strategy": {
+      "annualized": 0.07410020703633236,
+      "ending_usd": 2565275.0906765047,
+      "gain_usd": 565275.0906765047,
+      "return": 0.28263754533825236,
+      "start_usd": 2000000.0
+    },
+    "strategy_minus_reserve_return_bp": 1027.0668073835943,
+    "streams_usd": {
+      "aave_reserve": 182959.38526229362,
+      "depeg": 0.0,
+      "funding": 390504.2604760881,
+      "gas": -7841.999999998929,
+      "perp_fees": -7104.15963910578,
+      "price_perp": -137223.37871598837,
+      "price_spot": 114501.94288564316,
+      "slippage": -478.9667954854849,
+      "spot_fees": -15782.531764573254,
+      "steth_floor": 45740.53896763154,
+      "venue_event": 0.0
+    }
+  },
+  "last_label": {
+    "SI_DEAD": 0,
+    "SI_FAILS": 0,
+    "SI_FAIL_BUDGET": 0,
+    "SI_HALTED": 0,
+    "SI_HALTS": 0,
+    "SI_LIQ": 0,
+    "SI_PENDH0": -1,
+    "SI_PENDH1": -1,
+    "SI_PENDH2": -1,
+    "SI_PENDH3": -1,
+    "SI_REARM": 0,
+    "SI_STALE_RUN": 0,
+    "SI_TOPUP": 4141,
+    "SI_TRIM": 812,
+    "S_BTC_UNITS": 11.838918751441527,
+    "S_ETH_UNITS": 416.53269892423725,
+    "S_FROZEN_EQ": 0.0,
+    "S_HWM": 2571216.4323291825,
+    "S_NAV": 2565275.0906764925,
+    "S_NAVC": 1.2050008990627248e-08,
+    "S_PEND0": 0.0,
+    "S_PEND1": 0.0,
+    "S_PEND2": 0.0,
+    "S_PEND3": 0.0,
+    "S_RESERVE": 1084428.3805874768,
+    "S_SHORT_B": 11.838918751441527,
+    "S_SHORT_E": 398.87347602194836,
+    "S_VENUE_EQ": 372131.50201080745
+  },
+  "refreshed_overlap": {
+    "end": "2026-09-17T14:00:00Z",
+    "ending_difference_usd": 213162.27375050914,
+    "hours": 28383,
+    "reserve": {
+      "annualized": 0.04964611016393938,
+      "ending_usd": 2339970.784850443,
+      "gain_usd": 339970.7848504428,
+      "return": 0.16998539242522148,
+      "start_usd": 2000000.0
+    },
+    "start": "2023-06-23T00:00:00Z",
+    "strategy": {
+      "annualized": 0.07827309541836236,
+      "ending_usd": 2553133.058600952,
+      "gain_usd": 553133.0586009519,
+      "return": 0.276566529300476,
+      "start_usd": 2000000.0
+    },
+    "strategy_minus_reserve_return_bp": 1065.811368752545,
+    "streams_usd": {
+      "aave_reserve": 174282.25394074095,
+      "depeg": 0.0,
+      "funding": 370285.6465459909,
+      "gas": -7363.499999998929,
+      "perp_fees": -6685.564673070851,
+      "price_perp": -717312.3883076801,
+      "price_spot": 713216.0397344397,
+      "slippage": -464.5155490863435,
+      "spot_fees": -14851.999130592343,
+      "steth_floor": 42027.08604020883,
+      "venue_event": 0.0
+    }
+  }
+}

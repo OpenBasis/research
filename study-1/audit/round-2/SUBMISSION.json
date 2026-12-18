@@ -1,0 +1,37 @@
+{
+  "study": 1,
+  "round": 2,
+  "submission": "66b4549160b6936d081cb83fb66ef6dd1438596b",
+  "branch": "study-1",
+  "staged_utc": "2026-12-16T04:21:16Z",
+  "prior_review": {
+    "revision": "6ed3d4eefb10ad9e82c64d017b078af82da971eb",
+    "verdict": "FAIL",
+    "major": 3,
+    "minor": 4,
+    "blocker": 0
+  },
+  "amendments": [],
+  "auditor_brief_sha256": "e3db13d8574c111b232845ebea2c493a729ef718d60dcd5e7a61f44cd83e6f78",
+  "shared_criteria_sha256": "2cd8ae6eba009be201a10c6f1c4ddf9bcc85a5fce5333dd1b2107234df3c98c1",
+  "internal_bundle_replay": {
+    "started_utc": "2026-12-15T17:26:56Z",
+    "finished_utc": "2026-12-15T17:31:27Z",
+    "matched_outputs": 76,
+    "verified_inputs": 659,
+    "command": "python -B -u code/build.py <new-directory> --compare"
+  },
+  "status_at_staging": "Private. Prepared for owner relay. No Round 2 verdict.",
+  "sha256": {
+    "PROMPT.md": "1e2ae5ca8fbf5dfbd0a524aad9afe0e2395592f6e291663535141a5d3f7009f0",
+    "REPLAY.log": "90c6d530449bde2e73619c9d3dd337aaeab5b3e2aee7c664c1f3c5d0a3a20232",
+    "MUTATIONS.log": "6670303262405177e1c33d37c9c46fe943731f5fa855431f6dd3e6b3fde0d9e6",
+    "study-1-round-2.bundle": "171ffca4cd6957c4f940c243899ea02edbc6a1adbbe90c7b5341101b19a947c8",
+    "research/DESIGN.md": "e9540bd40d756470cc771a48867a9448c02b259af103a275360dbe3ac52e1bc5",
+    "research/inputs/inputs.json": "253f9bc4b85b69d986c71e76b721779cf0c9c1dc7a6e68f81e5664fa68532038",
+    "research/result_hashes.json": "ce8d17ff3244fb1f1dbb715c7f865058a82a073adf73761ee7ee0d32317353bf",
+    "research/audit/round-1/AUDIT_RESPONSE.md": "652a91c0eb3a7662dce32aba3070d9eb6fb3cd853a6e9c470cf2b644536383f8",
+    "research/audit/RESPONSE.md": "ea08dc623a92b208850508b7cd99d20d8274ded3e8fe12ec536b966601f99ca7",
+    "research/records/round-2/comparison.json": "ca652f7603df8e2beb60ffa95014f466b423ed5e2089059e5af2055c7c36616f"
+  }
+}

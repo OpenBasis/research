@@ -1,0 +1,26 @@
+{
+  "50": {
+    "conditional_credit": 8.403500000000001,
+    "discrete_dependence_bound": 24.61,
+    "independent_composition": 18.964,
+    "redemption_proxy": 5.0,
+    "transfer_proxy": 5.0,
+    "v1_interpolated_sum": 24.571833333333338
+  },
+  "95": {
+    "conditional_credit": 19.99844999999999,
+    "discrete_dependence_bound": 38.594,
+    "independent_composition": 30.957,
+    "redemption_proxy": 6.0,
+    "transfer_proxy": 6.0,
+    "v1_interpolated_sum": 38.56808333333331
+  },
+  "99": {
+    "conditional_credit": 26.963689999999996,
+    "discrete_dependence_bound": 42.041,
+    "independent_composition": 37.815,
+    "redemption_proxy": 6.0,
+    "transfer_proxy": 6.0,
+    "v1_interpolated_sum": 40.697980000000015
+  }
+}

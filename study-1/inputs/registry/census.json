@@ -1,0 +1,264 @@
+{
+  "checked_no_pause": [
+    {
+      "id": "lazarus_probing_2024_12",
+      "note": "Lazarus-linked wallets probing HL (Dec 2024): no pause, no exploit"
+    },
+    {
+      "id": "jelly_incident_2025_03",
+      "note": "JELLY manipulation (Mar 2025): asset-level trading halt/delist; USDC bridge unaffected"
+    }
+  ],
+  "events": [
+    {
+      "available_hours": 26289,
+      "basis": "Original event and V1 anchor, no new timing claim.",
+      "degraded_until_utc": "2023-12-15T21:04:00Z",
+      "description": "Arbitrum One sequencer outage (inscriptions surge + L1 client fault); the study's entire top-up route runs on Arbitrum",
+      "eligible": true,
+      "group": "inherited",
+      "id": "arb_seq_outage_20231215",
+      "index": 4215,
+      "kind": "route_chain_outage",
+      "main_outage_minutes": 88,
+      "route_relevant": true,
+      "source": "arbitrum_sequencer_outage_20231215_postmortem",
+      "start_epoch_s": 1702654140,
+      "start_utc": "2023-12-15T15:29:00Z"
+    },
+    {
+      "available_hours": 12060,
+      "basis": "Original event and V1 anchor, no new timing claim.",
+      "description": "Hyperliquid platform-wide API outage (traffic spike per team); start hour approximate from reporting (intra-day)",
+      "eligible": true,
+      "group": "inherited",
+      "id": "hl_api_outage_20250730",
+      "index": 18444,
+      "kind": "venue_api_outage",
+      "main_outage_minutes": 37,
+      "route_relevant": true,
+      "source": "hyperliquid_api_outage_20250730_protos",
+      "start_epoch_s": 1753876800,
+      "start_utc": "2025-07-30T12:00:00Z"
+    },
+    {
+      "available_hours": 9536,
+      "basis": "Original event and V1 anchor, no new timing claim.",
+      "description": "POPCAT price-manipulation attack (~$4.9M vault loss); Hyperliquid paused USDC deposits/withdrawals and the Arbitrum bridge ('paused for maintenance'), resumed the same day \u2014 a genuine bridge pause WITH a concurrent stress event",
+      "eligible": true,
+      "group": "inherited",
+      "id": "hl_popcat_bridge_pause_20251112",
+      "index": 20968,
+      "kind": "bridge_pause_concurrent_attack",
+      "main_outage_minutes": null,
+      "route_relevant": true,
+      "source": "hyperliquid_popcat_bridge_pause_20251112_decrypt",
+      "start_epoch_s": 1762964520,
+      "start_utc": "2025-11-12T16:22:00Z"
+    },
+    {
+      "available_hours": 2080,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_z9j3chl7r6bl",
+      "index": 28424,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/z9j3chl7r6bl",
+      "start_epoch_s": 1789806600,
+      "start_utc": "2026-09-19T08:30:00.000Z"
+    },
+    {
+      "available_hours": 1912,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_bdshdvmp09nz",
+      "index": 28592,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/bdshdvmp09nz",
+      "start_epoch_s": 1790411400,
+      "start_utc": "2026-09-26T08:30:00.000Z"
+    },
+    {
+      "available_hours": 1743,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_pfwvxl29cjpl",
+      "index": 28761,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/pfwvxl29cjpl",
+      "start_epoch_s": 1791018000,
+      "start_utc": "2026-10-03T09:00:00.000Z"
+    },
+    {
+      "available_hours": 1576,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_v5h84ft5nrtr",
+      "index": 28928,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/v5h84ft5nrtr",
+      "start_epoch_s": 1791620100,
+      "start_utc": "2026-10-10T08:15:00.000Z"
+    },
+    {
+      "available_hours": 1215,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_1g6btx6f71d0",
+      "index": 29289,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/1g6btx6f71d0",
+      "start_epoch_s": 1792920600,
+      "start_utc": "2026-10-25T09:30:00.000Z"
+    },
+    {
+      "available_hours": 1071,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_g9l72srzcfw6",
+      "index": 29433,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/g9l72srzcfw6",
+      "start_epoch_s": 1793439000,
+      "start_utc": "2026-10-31T09:30:00.000Z"
+    },
+    {
+      "available_hours": 904,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_dqc3w5bt6xb7",
+      "index": 29600,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/dqc3w5bt6xb7",
+      "start_epoch_s": 1794039300,
+      "start_utc": "2026-11-07T08:15:00.000Z"
+    },
+    {
+      "available_hours": 782,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_nmzdd6k37yz1",
+      "index": 29722,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/nmzdd6k37yz1",
+      "start_epoch_s": 1794480300,
+      "start_utc": "2026-11-12T10:45:00.000Z"
+    },
+    {
+      "available_hours": 736,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_92n7fb7953kq",
+      "index": 29768,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/92n7fb7953kq",
+      "start_epoch_s": 1794645000,
+      "start_utc": "2026-11-14T08:30:00.000Z"
+    },
+    {
+      "available_hours": 635,
+      "basis": "Arbitrum One feed and sequencer degradation. Inclusion may be affected. No claim of a halt or credit failure.",
+      "eligible": true,
+      "end_utc": "2026-11-18T15:24:00Z",
+      "group": "degradation",
+      "id": "arbitrum_one_20261118",
+      "index": 29869,
+      "route_relevant": true,
+      "source": "https://status.arbitrum.io/cmwmb4jwp01yx13ntullyvg70",
+      "start_epoch_s": 1795009800,
+      "start_utc": "2026-11-18T13:50:00Z"
+    },
+    {
+      "available_hours": 567,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_9k4f38mz5mvp",
+      "index": 29937,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/9k4f38mz5mvp",
+      "start_epoch_s": 1795253400,
+      "start_utc": "2026-11-21T09:30:00.000Z"
+    },
+    {
+      "available_hours": 400,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_lfx7sn4hkl2k",
+      "index": 30104,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/lfx7sn4hkl2k",
+      "start_epoch_s": 1795852800,
+      "start_utc": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "available_hours": 232,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": true,
+      "group": "announced upgrade",
+      "id": "upgrade_vhxhq0jcyvsr",
+      "index": 30272,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/vhxhq0jcyvsr",
+      "start_epoch_s": 1796459400,
+      "start_utc": "2026-12-05T08:30:00.000Z"
+    },
+    {
+      "available_hours": 64,
+      "basis": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption.",
+      "eligible": false,
+      "group": "announced upgrade",
+      "id": "upgrade_px4kqhg41zh8",
+      "index": 30440,
+      "route_relevant": true,
+      "source": "https://hyperliquid.statuspage.io/incidents/px4kqhg41zh8",
+      "start_epoch_s": 1797062400,
+      "start_utc": "2026-12-12T08:00:00.000Z"
+    }
+  ],
+  "extension_search": {
+    "evidence": [
+      "documents/F8_ARB_Q3.html",
+      "documents/F8_ARB_Q4.html",
+      "additional/ARB1_Nov18.html",
+      "documents/F8_HL_maintenance.json",
+      "documents/F8_HL_incidents.json"
+    ],
+    "excluded": [
+      {
+        "dates": [
+          "2026-10-19",
+          "2026-11-16"
+        ],
+        "reason": "Arbiscan explorer maintenance only"
+      },
+      {
+        "dates": [
+          "2026-11-18",
+          "2026-11-30"
+        ],
+        "reason": "Arbiscan explorer alerts only. The distinct sequencer alert on November 18 is included separately."
+      }
+    ],
+    "method": "Official incident and maintenance records plus a targeted search for USDC bridge pauses, API outages and Arbitrum One sequencing faults. This list bounds documented evidence only. Preserve the three original dates. Apply the original 25 and T\u2212200 eligibility rule. The 13 announced upgrades and one degradation are conditional overlays, separate from the inherited list.",
+    "start": "2026-09-17T15:00Z",
+    "status": "No specific stopped credits established by these extension notices. Historical API responses can omit events. No clean-uptime inference.",
+    "through": "2026-12-14T23:00Z"
+  },
+  "method": "dated web search 2026-09-17 for route/venue pause events inside the study window; terms: 'Arbitrum sequencer outage 2023..2026', 'Hyperliquid halt outage bridge paused deposits withdrawals suspended 2023..2026'; events with no pause are recorded as checked_no_pause",
+  "sources_pinned": {
+    "arbitrum_sequencer_outage_20231215_postmortem": "https://raw.githubusercontent.com/ArbitrumFoundation/docs/50ee88b406e6e5f3866b32d147d05a6adb0ab50e/postmortems/15_Dec_2023.md",
+    "hyperliquid_api_outage_20250730_protos": "https://protos.com/hyperliquid-claimed-100-uptime-during-37-minute-outage/",
+    "hyperliquid_popcat_bridge_pause_20251112_decrypt": "https://decrypt.co/348355/hyperliquid-paused-some-withdrawals-popcat-trader-scrutiny"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "benchmark_intersections": {
+    "aave_usdc": {
+      "comparator": 0.048661781855002514,
+      "edge_bp": 254.38425181329842,
+      "first": "2023-06-23T00:00:00Z",
+      "hours": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07410020703633236
+    },
+    "floor_composite_50steth_50zero": {
+      "comparator": 0.014644019253556281,
+      "edge_bp": 594.5618778277608,
+      "first": "2023-06-23T00:00:00Z",
+      "hours": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07410020703633236
+    },
+    "sdai": {
+      "comparator": 0.042718835008756235,
+      "edge_bp": 313.81372027576117,
+      "first": "2023-06-23T00:00:00Z",
+      "hours": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07410020703633236
+    },
+    "steth": {
+      "comparator": 0.02950245956641475,
+      "edge_bp": 445.97747469917607,
+      "first": "2023-06-23T00:00:00Z",
+      "hours": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07410020703633236
+    },
+    "susde": {
+      "comparator": 0.0888802393729809,
+      "edge_bp": -123.29289260838038,
+      "first": "2024-02-17T00:00:00Z",
+      "hours": 24768,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07655095011214286
+    },
+    "tbill_bey": {
+      "comparator": 0.04617304888005746,
+      "edge_bp": 279.27158156274896,
+      "first": "2023-06-23T00:00:00Z",
+      "hours": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "strategy": 0.07410020703633236
+    }
+  },
+  "daily": {
+    "BTC_depth": {
+      "extension_carry": 2121,
+      "last_raw": "2026-04-03T00:00:00Z",
+      "latest_age_h": 6143,
+      "legacy_flag": 6095,
+      "prior_date_missing": 6504
+    },
+    "BTC_mid": {
+      "first": "2023-06-23",
+      "last": "2026-04-03",
+      "max_abs_bp": 160.93476297627694,
+      "n": 996,
+      "rmse_bp": 11.468762580676202,
+      "worst_day": "2026-01-31"
+    },
+    "BTC_open_interest": {
+      "extension_carry": 2121,
+      "last_raw": "2026-04-03T00:00:00Z",
+      "latest_age_h": 6143,
+      "legacy_flag": 6095,
+      "prior_date_missing": 6096
+    },
+    "ETH_depth": {
+      "extension_carry": 2121,
+      "last_raw": "2026-04-03T00:00:00Z",
+      "latest_age_h": 6143,
+      "legacy_flag": 6095,
+      "prior_date_missing": 6504
+    },
+    "ETH_mid": {
+      "first": "2023-06-23",
+      "last": "2026-04-03",
+      "max_abs_bp": 278.6662616555735,
+      "n": 996,
+      "rmse_bp": 16.359733206423638,
+      "worst_day": "2026-01-31"
+    },
+    "ETH_open_interest": {
+      "extension_carry": 2121,
+      "last_raw": "2026-04-03T00:00:00Z",
+      "latest_age_h": 6143,
+      "legacy_flag": 6095,
+      "prior_date_missing": 6096
+    }
+  },
+  "funding": {
+    "BTC": {
+      "first_payment_ms": 1687478400068,
+      "last_payment_ms": 1797289200046,
+      "last_spot_open_s": 1797285600,
+      "max_jitter_ms": 887645,
+      "min_jitter_ms": 0,
+      "missing_utc": [
+        "2023-07-02T20:00:00Z",
+        "2023-08-23T20:00:00Z",
+        "2024-08-15T13:00:00Z"
+      ],
+      "over_minute": 4,
+      "payment_count": 30501
+    },
+    "ETH": {
+      "first_payment_ms": 1687478400068,
+      "last_payment_ms": 1797289200046,
+      "last_spot_open_s": 1797285600,
+      "max_jitter_ms": 887645,
+      "min_jitter_ms": 0,
+      "missing_utc": [
+        "2023-07-02T20:00:00Z",
+        "2023-08-23T20:00:00Z",
+        "2024-08-15T13:00:00Z"
+      ],
+      "over_minute": 4,
+      "payment_count": 30501
+    }
+  },
+  "notice_coverage": {
+    "difference_hours": 22.0,
+    "eligible": 16,
+    "extension_maintenance": 13,
+    "incidents": 10,
+    "inherited": 3,
+    "last_hours": 63,
+    "maintenance": 50,
+    "major_pre_incidents": 2,
+    "official_floor": "2025-07-29T14:00:00Z",
+    "pre_incidents_outside_list": 9,
+    "pre_maintenance": 37,
+    "registered": 17,
+    "registered_anchor": "2025-07-30T12:00:00Z"
+  },
+  "reserve_diagnostics": {
+    "active_native_hours": 30360,
+    "all_hours": 30504,
+    "base_only": {
+      "annualized": 0.0479482776543488,
+      "end_usd": 2354275.309354219
+    },
+    "below": [
+      {
+        "hours": 171,
+        "threshold_usd": 100000
+      },
+      {
+        "hours": 3051,
+        "threshold_usd": 2000000
+      },
+      {
+        "hours": 4666,
+        "threshold_usd": 5000000
+      }
+    ],
+    "convention": "Strictly prior snapshots. Base-only and generic use identical decompounding and clock. No change to either simulated book.",
+    "cutover": {
+      "apy_pct": 2.28066,
+      "first_applied": "2023-06-29T00:00:00Z",
+      "snapshot": "2023-06-28T23:00:59.543Z",
+      "tvl_usd": 17196
+    },
+    "extension_below_100k": [
+      {
+        "above_snapshot": 0,
+        "apy_pct": 12.85564,
+        "base_pct": 12.85564,
+        "first_applied": "2026-11-17T00:00:00Z",
+        "hours": 24,
+        "last_applied": "2026-11-17T23:00:00Z",
+        "reward_pct": null,
+        "snapshot": "2026-11-16T23:01:13.001Z",
+        "topups": 2,
+        "tvl_usd": 22797
+      },
+      {
+        "above_snapshot": 2,
+        "apy_pct": 12.93868,
+        "base_pct": 12.93868,
+        "first_applied": "2026-11-20T21:00:00Z",
+        "hours": 27,
+        "last_applied": "2026-11-21T23:00:00Z",
+        "reward_pct": null,
+        "snapshot": "2026-11-20T20:01:04.455Z",
+        "topups": 4,
+        "tvl_usd": 26423
+      }
+    ],
+    "extension_exceedances": 2,
+    "extension_topups": 222,
+    "generic": {
+      "annualized": 0.04866178185499149,
+      "end_usd": 2359861.72919968
+    },
+    "generic_minus_base_bp": 7.135042006426867,
+    "generic_minus_base_end_usd": 5586.419845460914,
+    "minimum": {
+      "apy_pct": 31.2552,
+      "first_applied": "2023-06-30T00:00:00Z",
+      "snapshot": "2023-06-29T23:00:57.990Z",
+      "tvl_usd": 4751
+    },
+    "native_snapshots": 1265,
+    "reward_hours": 1848,
+    "reward_snapshots": 77,
+    "six_day_window": {
+      "comparator_interest": 2609.348606134299,
+      "first": "2026-11-16T00:00:00Z",
+      "hours": 144,
+      "last": "2026-11-21T23:00:00Z",
+      "share_of_extension": 0.13118274126690682
+    }
+  },
+  "yields": {
+    "aave_v3_arbitrum_usdc_native": {
+      "available_age_over_24h": 83,
+      "eligible_hours": 30360,
+      "first_eligible_label": "2023-06-29T00:00:00Z",
+      "generic_differs_from_base": 77,
+      "last_source_time": "2026-12-13T23:01:34.234Z",
+      "max_available_age_hours": 39.98051416668627,
+      "missing_base": 0,
+      "nonzero_reward_snapshots": 77,
+      "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+    },
+    "aave_v3_arbitrum_usdce": {
+      "available_age_over_24h": 1152,
+      "eligible_hours": 30504,
+      "first_eligible_label": "2023-06-23T00:00:00Z",
+      "generic_differs_from_base": 0,
+      "last_source_time": "2026-12-13T23:01:34.234Z",
+      "max_available_age_hours": 967.9812744444608,
+      "missing_base": 0,
+      "nonzero_reward_snapshots": 0,
+      "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+    },
+    "ethena_susde": {
+      "available_age_over_24h": 22,
+      "eligible_hours": 24768,
+      "first_eligible_label": "2024-02-17T00:00:00Z",
+      "generic_differs_from_base": 0,
+      "last_source_time": "2026-12-13T23:01:21.463Z",
+      "max_available_age_hours": 31.966333333320087,
+      "missing_base": 0,
+      "nonzero_reward_snapshots": 0,
+      "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+    },
+    "lido_steth": {
+      "available_age_over_24h": 105,
+      "eligible_hours": 30504,
+      "first_eligible_label": "2023-06-23T00:00:00Z",
+      "generic_differs_from_base": 0,
+      "last_source_time": "2026-12-13T23:01:24.084Z",
+      "max_available_age_hours": 34.96424972222911,
+      "missing_base": 0,
+      "nonzero_reward_snapshots": 0,
+      "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+    },
+    "sky_sdai": {
+      "available_age_over_24h": 94,
+      "eligible_hours": 30504,
+      "first_eligible_label": "2023-06-23T00:00:00Z",
+      "generic_differs_from_base": 0,
+      "last_source_time": "2026-12-13T23:01:42.563Z",
+      "max_available_age_hours": 83.96946027775606,
+      "missing_base": 0,
+      "nonzero_reward_snapshots": 0,
+      "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+    }
+  }
+}

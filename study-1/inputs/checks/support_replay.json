@@ -1,0 +1,273 @@
+{
+  "route_replayed": 101,
+  "scope": "Source replay, inventories and field comparisons only.",
+  "support": {
+    "D3_BTC": {
+      "duplicates": 0,
+      "first": "2026-05-21T04:00:00Z",
+      "last": "2026-12-14T22:00:00Z",
+      "observations": 4987
+    },
+    "D3_ETH": {
+      "duplicates": 0,
+      "first": "2026-05-21T04:00:00Z",
+      "last": "2026-12-14T22:00:00Z",
+      "observations": 4987
+    },
+    "D4": {
+      "BTC": {
+        "changed_fields": {
+          "mid_price": 603
+        },
+        "duplicates": 0,
+        "first": "2023-06-13T00:00:00Z",
+        "largest_absolute_mid_price_revision": 5.820766091346741e-11,
+        "last": "2026-04-03T00:00:00Z",
+        "missing_dates": [
+          "2024-01-10",
+          "2024-02-01",
+          "2025-10-17",
+          "2025-10-18",
+          "2025-10-19",
+          "2025-10-20",
+          "2025-10-21",
+          "2025-10-22",
+          "2025-11-18",
+          "2025-11-19",
+          "2025-11-20",
+          "2025-11-21",
+          "2025-11-22",
+          "2025-11-23",
+          "2025-11-24",
+          "2025-11-25",
+          "2026-01-30"
+        ],
+        "observations": 1009
+      },
+      "ETH": {
+        "changed_fields": {
+          "mid_price": 608
+        },
+        "duplicates": 0,
+        "first": "2023-06-13T00:00:00Z",
+        "largest_absolute_mid_price_revision": 2.2737367544323206e-12,
+        "last": "2026-04-03T00:00:00Z",
+        "missing_dates": [
+          "2024-01-10",
+          "2024-02-01",
+          "2025-10-17",
+          "2025-10-18",
+          "2025-10-19",
+          "2025-10-20",
+          "2025-10-21",
+          "2025-10-22",
+          "2025-11-18",
+          "2025-11-19",
+          "2025-11-20",
+          "2025-11-21",
+          "2025-11-22",
+          "2025-11-23",
+          "2025-11-24",
+          "2025-11-25",
+          "2026-01-30"
+        ],
+        "observations": 1009
+      }
+    },
+    "D5": {
+      "BTC": {
+        "changed_fields": {},
+        "duplicates": 0,
+        "first": "2023-06-13T00:00:00Z",
+        "last": "2026-04-03T00:00:00Z",
+        "missing_dates": [],
+        "observations": 1026
+      },
+      "ETH": {
+        "changed_fields": {},
+        "duplicates": 0,
+        "first": "2023-06-13T00:00:00Z",
+        "last": "2026-04-03T00:00:00Z",
+        "missing_dates": [],
+        "observations": 1026
+      }
+    },
+    "D6_aave_v3_arbitrum_usdc_native": {
+      "absent_prior_timestamps": [
+        "2026-09-17T13:01:48.869Z"
+      ],
+      "available_fields": [
+        "apy",
+        "apyBase",
+        "apyBase7d",
+        "apyReward",
+        "il7d",
+        "pricePerShare",
+        "timestamp",
+        "tvlUsd"
+      ],
+      "changed_fields": {},
+      "duplicates": 0,
+      "first": "2023-06-28T23:00:59.543000Z",
+      "first_eligible_label": "2023-06-29T00:00:00Z",
+      "last": "2026-12-13T23:01:34.234000Z",
+      "last_eligible_observation": "2026-12-13T23:01:34.234Z",
+      "non_null_counts": {
+        "apy": 1265,
+        "apyBase": 1265,
+        "apyReward": 80
+      },
+      "null_apy": 0,
+      "observations": 1265
+    },
+    "D6_aave_v3_arbitrum_usdce": {
+      "absent_prior_timestamps": [
+        "2026-09-17T13:01:48.869Z"
+      ],
+      "available_fields": [
+        "apy",
+        "apyBase",
+        "apyBase7d",
+        "apyReward",
+        "il7d",
+        "pricePerShare",
+        "timestamp",
+        "tvlUsd"
+      ],
+      "changed_fields": {},
+      "duplicates": 0,
+      "first": "2022-08-08T00:00:00Z",
+      "first_eligible_label": "2022-08-08T01:00:00Z",
+      "last": "2026-12-13T23:01:34.234000Z",
+      "last_eligible_observation": "2026-12-13T23:01:34.234Z",
+      "non_null_counts": {
+        "apy": 1545,
+        "apyBase": 1545,
+        "apyReward": 86
+      },
+      "null_apy": 0,
+      "observations": 1545
+    },
+    "D7_lido_steth": {
+      "absent_prior_timestamps": [
+        "2026-09-17T13:01:25.239Z"
+      ],
+      "available_fields": [
+        "apy",
+        "apyBase",
+        "apyBase7d",
+        "apyReward",
+        "il7d",
+        "pricePerShare",
+        "timestamp",
+        "tvlUsd"
+      ],
+      "changed_fields": {},
+      "duplicates": 0,
+      "first": "2022-05-03T00:00:00Z",
+      "first_eligible_label": "2022-05-03T01:00:00Z",
+      "last": "2026-12-13T23:01:24.084000Z",
+      "last_eligible_observation": "2026-12-13T23:01:24.084Z",
+      "non_null_counts": {
+        "apy": 1686,
+        "apyBase": 1686,
+        "apyReward": 0
+      },
+      "null_apy": 0,
+      "observations": 1686
+    },
+    "D9_ethena_susde": {
+      "absent_prior_timestamps": [
+        "2026-09-17T13:02:13.887Z"
+      ],
+      "available_fields": [
+        "apy",
+        "apyBase",
+        "apyBase7d",
+        "apyReward",
+        "il7d",
+        "pricePerShare",
+        "timestamp",
+        "tvlUsd"
+      ],
+      "changed_fields": {},
+      "duplicates": 0,
+      "first": "2024-02-16T23:01:19.228000Z",
+      "first_eligible_label": "2024-02-17T00:00:00Z",
+      "last": "2026-12-13T23:01:21.463000Z",
+      "last_eligible_observation": "2026-12-13T23:01:21.463Z",
+      "non_null_counts": {
+        "apy": 1032,
+        "apyBase": 1032,
+        "apyReward": 0
+      },
+      "null_apy": 0,
+      "observations": 1032
+    },
+    "D9_sky_sdai": {
+      "absent_prior_timestamps": [
+        "2026-09-17T13:01:40.259Z"
+      ],
+      "available_fields": [
+        "apy",
+        "apyBase",
+        "apyBase7d",
+        "apyReward",
+        "il7d",
+        "pricePerShare",
+        "timestamp",
+        "tvlUsd"
+      ],
+      "changed_fields": {},
+      "duplicates": 0,
+      "first": "2022-12-04T23:01:38.938000Z",
+      "first_eligible_label": "2022-12-05T00:00:00Z",
+      "last": "2026-12-13T23:01:42.563000Z",
+      "last_eligible_observation": "2026-12-13T23:01:42.563Z",
+      "non_null_counts": {
+        "apy": 1469,
+        "apyBase": 1469,
+        "apyReward": 0
+      },
+      "null_apy": 0,
+      "observations": 1469
+    }
+  },
+  "support_replayed": 31,
+  "warmup": {
+    "D1_BTC": {
+      "changed": [],
+      "first_label": "2023-05-12T00:00:00Z",
+      "page_spill": {},
+      "previous_label": "2023-06-22T23:00:00Z",
+      "rows": 441
+    },
+    "D1_ETH": {
+      "changed": [],
+      "first_label": "2023-05-12T00:00:00Z",
+      "page_spill": {},
+      "previous_label": "2023-06-22T23:00:00Z",
+      "rows": 441
+    },
+    "D2_BTC": {
+      "changed": [],
+      "first_label": "2023-05-12T01:00:00Z",
+      "page_spill": {
+        "outside_window": 1,
+        "same_as_in_range": 109
+      },
+      "previous_label": "2023-06-22T23:00:00Z",
+      "rows": 1007
+    },
+    "D2_ETH": {
+      "changed": [],
+      "first_label": "2023-05-12T01:00:00Z",
+      "page_spill": {
+        "outside_window": 1,
+        "same_as_in_range": 109
+      },
+      "previous_label": "2023-06-22T23:00:00Z",
+      "rows": 1007
+    }
+  }
+}

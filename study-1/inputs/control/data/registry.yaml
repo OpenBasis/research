@@ -1,0 +1,80 @@
+# Asset/venue/series registry (DESIGN §3 data rule 1).
+# hedgeable: whether the study's perp venue lists a matching contract for the
+#            full window. survivorship: live | delisted | frozen_feed.
+# THIS FILE IS CONFIGURATION: engine/panel.py loads it and the classifications
+# below CONTROL loading (asset set, series source files, survivorship
+# exclusions, stale-carry authorization). A delisted survivorship flag excludes
+# the series from loading; a missing/incorrect treatment flag refuses the
+# stale carry (audit R1-M01). Nothing is zero-padded (rule 2).
+
+assets:
+  ETH:
+    role: spot_long + perp_short
+    hedgeable: true
+    spot_mark_source: coinbase_ETH-USD_hourly_close
+    spot_source_file: coinbase/candles1h_ETHUSD.json
+    perp_source: hyperliquid_ETH_perp (mark reconstructed per DESIGN 3.6)
+    funding_source_file: hyperliquid/funding_ETH.json
+    floor_yield: steth_exchange_rate (defillama lido pool, dated daily APR)
+    floor_source_file: defillama/lido_steth.json
+    survivorship: live
+  BTC:
+    role: spot_long + perp_short
+    hedgeable: true
+    spot_mark_source: coinbase_BTC-USD_hourly_close
+    spot_source_file: coinbase/candles1h_BTCUSD.json
+    perp_source: hyperliquid_BTC_perp (mark reconstructed per DESIGN 3.6)
+    funding_source_file: hyperliquid/funding_BTC.json
+    floor_yield: none (native BTC, zero floor — disclosed)
+    survivorship: live
+
+venues:
+  hyperliquid:
+    role: perp_short_venue
+    series:
+      funding_premium_hourly: {coverage: 2023-05-12..window_end, survivorship: live}
+      candles_1h: {coverage: trailing ~5000h only, survivorship: live,
+                   use: validation_only (never as pre-coverage history)}
+      depth_curves_daily: {coverage: 2023-06-13..2026-04-03, survivorship: frozen_feed,
+                           treatment: explicit_stale_carry_forward, treatment_ref: DESIGN 3.4}
+      open_interest_daily_usd: {coverage: 2023-06-13..2026-04-03, survivorship: frozen_feed,
+                                treatment: explicit_stale_carry_forward,
+                                units: USD_notional (verified vs known venue OI levels)}
+  aave_v3_arbitrum:
+    role: reserve_venue
+    series:
+      usdc_native_apy: {coverage: 2023-06-28.., survivorship: live,
+                        source_file: defillama/aave_v3_arbitrum_usdc_native.json}
+      usdce_apy: {coverage: 2022-08-08.., survivorship: live,
+                  source_file: defillama/aave_v3_arbitrum_usdce.json,
+                  use: reserve rate 2023-06-23..cutover only (DESIGN C19)}
+  coinbase_exchange:
+    role: spot_mark_source (single documented mark source)
+    series:
+      candles_1h: {coverage: full_window, survivorship: live}
+  arbitrum_one:
+    role: route_chain (Aave redeem -> USDC transfer -> HL bridge credit)
+    series:
+      bridge_deposit_lineage: {coverage: sampled dated windows 2024-01..2026-09,
+                               note: exhaustive gap-free log sweep shows the sampled
+                                     Bridge2 contract received its first deposit on
+                                     2023-12-02 — zero events before that (predecessor
+                                     bridge handled earlier deposits), disclosed}
+
+benchmarks:
+  tbill_dtb3: {source: FRED DTB3, source_file: fred/DTB3.csv, kind: fred_dtb3,
+               coverage: full_window, survivorship: live,
+               holidays: dropped (as-of carry)}
+  susde: {source: defillama ethena pool, source_file: defillama/ethena_susde.json,
+          kind: defillama, coverage: from 2024-02 (token launch),
+          survivorship: live, treatment: common_window_never_backcast}
+  sdai: {source: defillama sky pool, source_file: defillama/sky_sdai.json,
+         kind: defillama, coverage: full_window, survivorship: live}
+  steth: {source: defillama lido pool, source_file: defillama/lido_steth.json,
+          kind: defillama, coverage: full_window, survivorship: live}
+  floor_composite: {definition: 0.5*steth + 0.5*zero (the book's own floor stack),
+                    derived: true}
+
+exclusions:
+  - "none: no series required by DESIGN §3 was found delisted within the window;
+     the two frozen CDN feeds are carried explicitly stale (not excluded, not padded)"

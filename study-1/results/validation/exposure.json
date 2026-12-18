@@ -1,0 +1,235 @@
+{
+  "base": {
+    "buy_trim_hours": 0,
+    "end_spot_usd": 1374.55,
+    "end_units": 17.65922290228889,
+    "eth_mismatch_at_peak_usd": 46962.0881679022,
+    "extension_trim_hours": 45,
+    "paired_trim_usd": 3299014.4278748618,
+    "peak_pct": 1.9053664566943012,
+    "peak_usd": 47138.93367497552,
+    "peak_utc": "2025-10-07T13:00:00Z",
+    "pre_trim_excess_usd": [
+      2.403027051826939,
+      21786.980004926096
+    ],
+    "split_spot_usd": 2460.06,
+    "split_units": 15.850579140416073,
+    "trajectory_sha256": "562698edb661e00b874b59d4517f64e4debc3a4468702de5384fa6769a073d3f",
+    "trim_hours": 812,
+    "trim_max_pct": 1.889950028657486,
+    "trim_min_pct": 0.22410203605697193,
+    "trim_mismatch_usd": [
+      4528.205993049624,
+      47059.41102009923
+    ]
+  },
+  "down": {
+    "F1": {
+      "buy_trim_runs": 0,
+      "eth_overlay_event_unhedged_usd": [
+        -6334.796325742519,
+        -239.2608579859016
+      ],
+      "eth_overlay_runs": 84,
+      "event_matched_usd": [
+        -214.77554811325555,
+        132.52074311442453
+      ],
+      "event_nav_change_usd": [
+        -6695.944798272569,
+        34.89952254947275
+      ],
+      "event_negative": 108,
+      "event_recorded_usd": [
+        -6420.001033444481,
+        45.59927275462542
+      ],
+      "event_unhedged_usd": [
+        -6334.796325742519,
+        122.72824086704028
+      ],
+      "max_error_usd": 3.5131719755554514e-10,
+      "runs": 120,
+      "trim_runs": 70,
+      "trough_matched_usd": [
+        -501.34323067511355,
+        290.1710589410739
+      ],
+      "trough_nav_change_usd": [
+        -7524.765369916335,
+        34.89952254947275
+      ],
+      "trough_recorded_usd": [
+        -7440.776489356416,
+        30.381902092136443
+      ],
+      "trough_unhedged_usd": [
+        -6939.433258681261,
+        122.72824086704028
+      ],
+      "week_matched_usd": [
+        -681.552032245643,
+        539.2739924474282
+      ],
+      "week_nav_change_usd": [
+        -2444.0606125839986,
+        13403.874062503222
+      ],
+      "week_recorded_usd": [
+        -5645.529661344655,
+        5956.301268203068
+      ],
+      "week_unhedged_usd": [
+        -5070.725718210265,
+        6271.288627579734
+      ]
+    },
+    "F3": {
+      "buy_trim_runs": 0,
+      "eth_overlay_event_unhedged_usd": [
+        -10251.546545152767,
+        -549.1621580204584
+      ],
+      "eth_overlay_runs": 60,
+      "event_matched_usd": [
+        -434.63929012707507,
+        344.8272365182382
+      ],
+      "event_nav_change_usd": [
+        -10514.372437270358,
+        527.8174632238224
+      ],
+      "event_negative": 60,
+      "event_recorded_usd": [
+        -10602.371051209571,
+        -573.5275015184889
+      ],
+      "event_unhedged_usd": [
+        -10251.546545152767,
+        -549.1621580204584
+      ],
+      "max_error_usd": 3.2146374451258453e-10,
+      "runs": 60,
+      "trim_runs": 34,
+      "trough_matched_usd": [
+        -1028.5749024325944,
+        314.316487551255
+      ],
+      "trough_nav_change_usd": [
+        -10514.372437270358,
+        -255.90719948895276
+      ],
+      "trough_recorded_usd": [
+        -10602.371051209571,
+        -568.191299720318
+      ],
+      "trough_unhedged_usd": [
+        -10251.546545152767,
+        -224.75421872963392
+      ],
+      "week_matched_usd": [
+        -710.5355937867797,
+        583.4093468965318
+      ],
+      "week_nav_change_usd": [
+        -6330.152051543817,
+        12714.35477652261
+      ],
+      "week_recorded_usd": [
+        -9437.132708739082,
+        3481.899134431733
+      ],
+      "week_unhedged_usd": [
+        -8893.778370601292,
+        3799.9000809284066
+      ]
+    }
+  },
+  "f7": {
+    "above_659_rounded": 15,
+    "below_at_last": 2,
+    "bottom_10_halts": 10,
+    "bottom_50_halts": 35,
+    "buy_trim_cost_usd": [
+      185956.95596319967,
+      296511.5283473407
+    ],
+    "buy_trim_hours": [
+      173,
+      563
+    ],
+    "cost_usd": [
+      187606.1951150021,
+      297829.05931175896
+    ],
+    "crossed": 59,
+    "crossing_to_halt_hours": [
+      266,
+      6270
+    ],
+    "decision_drawdown_pct": [
+      8.000025149991608,
+      8.133995661022752
+    ],
+    "halts": 59,
+    "hash_matches": 59,
+    "last_pct": [
+      4.700537756032045,
+      9.742827262003491
+    ],
+    "max_cost_path": 347,
+    "max_pct": [
+      5.3781764047408505,
+      9.848027690353305
+    ],
+    "over_five_without_paired_trim": 47,
+    "path_659_usd": 256308.04265342595,
+    "paths": 1000,
+    "peak_to_halt_hours": [
+      183,
+      2386
+    ],
+    "recorded_drawdown_pct": [
+      8.048986878410577,
+      9.841570771803498
+    ],
+    "with_buy_trim": 59,
+    "with_buy_trim_below": 21
+  },
+  "price": {
+    "extension": {
+      "matched_btc_usd": -62.05212657490356,
+      "matched_eth_usd": -129.69132327583245,
+      "matched_usd": -191.7434498507366,
+      "max_error_usd": 3.143156845908379e-10,
+      "max_unit_error_eth": 5.684341886080802e-14,
+      "recorded_usd": -18625.08725710481,
+      "transitions": 2121,
+      "unhedged_pct": 98.970509790329,
+      "unhedged_usd": -18433.343807250236
+    },
+    "full": {
+      "matched_btc_usd": 133.15134808697977,
+      "matched_eth_usd": -1387.533051144312,
+      "matched_usd": -1254.3817030573337,
+      "max_error_usd": 3.3793412512750365e-10,
+      "max_unit_error_eth": 5.684341886080802e-14,
+      "recorded_usd": -22721.4358303452,
+      "transitions": 30503,
+      "unhedged_pct": 94.47930266191601,
+      "unhedged_usd": -21467.05412728487
+    },
+    "overlap": {
+      "matched_btc_usd": 195.20347466188332,
+      "matched_eth_usd": -1257.8417278684794,
+      "matched_usd": -1062.638253206597,
+      "max_error_usd": 3.3793412512750365e-10,
+      "max_unit_error_eth": 5.684341886080802e-14,
+      "recorded_usd": -4096.348573240391,
+      "transitions": 28382,
+      "unhedged_pct": 74.05889088278533,
+      "unhedged_usd": -3033.7103200346346
+    }
+  }
+}

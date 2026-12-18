@@ -1,0 +1,31 @@
+{
+ "bootstrap_p5": 0.04523754690516029,
+ "description": "no-trade floor: same capital 100% in Aave v3 Arbitrum USDC (dated APY, C19 cutover)",
+ "full_window_apy_geometric": 0.048661781855005026,
+ "per_year": [
+  {
+   "apy_geometric": 0.051225193606346586,
+   "hours": 4608,
+   "year": 2023
+  },
+  {
+   "apy_geometric": 0.07689218050875213,
+   "hours": 8784,
+   "year": 2024
+  },
+  {
+   "apy_geometric": 0.039381071266427536,
+   "hours": 8760,
+   "year": 2025
+  },
+  {
+   "apy_geometric": 0.02793618658386232,
+   "hours": 8352,
+   "year": 2026
+  }
+ ],
+ "s5_bootstrap_p5_pass": true,
+ "s5_full_window_pass": true,
+ "strategy_minus_floor_bootstrap_p5_bps": 219.82556630410718,
+ "strategy_minus_floor_full_window_bps": 254.3842518132733
+}

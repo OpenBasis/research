@@ -1,0 +1,34 @@
+[
+  {
+    "hours": 4000,
+    "last": "2023-12-06T15:00:00Z",
+    "passed": true,
+    "postings": "b5b214e1ccceff7043e661d4a65e1c8c5296dd46b9875b093febbf2df19c4f98",
+    "state_f": "2f0849e28056cfafe8dea5a61a2fa6932eed0ba5cccfad86b4c278ade866f77f",
+    "state_i": "89c2ff446641c1e6e3f9c80087c9aef0287393e6d933a624defcd9150f666474"
+  },
+  {
+    "hours": 12000,
+    "last": "2024-11-03T23:00:00Z",
+    "passed": true,
+    "postings": "f2a7b3acbfe767a6f8cdf079294246f931ed2da6f12c21d28ad07b7b85009f3f",
+    "state_f": "4ce20818f76b01b120d80c5ec5cda8fe6654ad56ebdd93647ab14e861d1d774e",
+    "state_i": "5da75b5b11cc758b145dd57cf309afcdef3af7058893ada33c69511539fc5e0a"
+  },
+  {
+    "hours": 20000,
+    "last": "2025-10-03T07:00:00Z",
+    "passed": true,
+    "postings": "934351fe1f8f4b5c148c65c533786e61b0e03d0769d7d9b310f9a479388da5fe",
+    "state_f": "c1fc76aceb066ad3917d55fbb954a476593613a55847f949c016d3e3795cfc21",
+    "state_i": "7650dcf0e2b7b26194f5ac722693754c876b7d2145defc281eb851c262ea4d43"
+  },
+  {
+    "hours": 28383,
+    "last": "2026-09-17T14:00:00Z",
+    "passed": true,
+    "postings": "7c66637ff821906bfac5db64f5495edf0b2cded70a98e730c7064677ab97ad4f",
+    "state_f": "0f11f43c151e4a83fbe87cab5fc000aa49df1a9d7a0a5deba80943c85a8bf959",
+    "state_i": "6722cd70535de6fe07aa7b93b44565b69e7eaf96df175c6512d247f3e17b22e9"
+  }
+]

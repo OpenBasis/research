@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "BTC",
+    "execution_clip": 0,
+    "funding": 6,
+    "nav_usd": 2000000,
+    "oi": 0,
+    "rows": 2121
+  },
+  {
+    "asset": "ETH",
+    "execution_clip": 0,
+    "funding": 0,
+    "nav_usd": 2000000,
+    "oi": 0,
+    "rows": 2121
+  },
+  {
+    "asset": "BTC",
+    "execution_clip": 0,
+    "funding": 5,
+    "nav_usd": 500000,
+    "oi": 0,
+    "rows": 2121
+  },
+  {
+    "asset": "ETH",
+    "execution_clip": 0,
+    "funding": 0,
+    "nav_usd": 500000,
+    "oi": 0,
+    "rows": 2121
+  },
+  {
+    "asset": "BTC",
+    "execution_clip": 9,
+    "funding": 0,
+    "nav_usd": 5000000,
+    "oi": 0,
+    "rows": 2121
+  },
+  {
+    "asset": "ETH",
+    "execution_clip": 9,
+    "funding": 0,
+    "nav_usd": 5000000,
+    "oi": 0,
+    "rows": 2121
+  }
+]

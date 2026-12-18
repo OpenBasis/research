@@ -1,0 +1,96 @@
+{
+  "clock": "UTC hourly settlement labels",
+  "control": "70333fc13fcd1d69bfc46d1389eb7eb75830619a",
+  "first_s": 1687478400,
+  "gaps_and_revisions": "checks/capture.json",
+  "labels": 30504,
+  "last_s": 1797289200,
+  "ledgers": [
+    "evidence/additional/requests.jsonl",
+    "evidence/documents/requests.jsonl",
+    "evidence/hourly/provenance.jsonl",
+    "evidence/route/requests.jsonl",
+    "evidence/support/requests.jsonl"
+  ],
+  "sources": [
+    {
+      "availability": "Settlement floor, UTC hour. Three missing per asset.",
+      "id": "D1",
+      "root": "evidence/hourly/normalized/hyperliquid",
+      "title": "Hyperliquid funding and premium",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Label equals open plus one hour. All closes present.",
+      "id": "D2",
+      "root": "evidence/hourly/normalized/coinbase",
+      "title": "Coinbase USD closes",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Validation only, 4987 complete per asset.",
+      "id": "D3",
+      "root": "evidence/support/normalized/hyperliquid",
+      "title": "Hyperliquid hourly candles",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Prior UTC day. Last 2026-04-03. 17 internal missing dates.",
+      "id": "D4",
+      "root": "evidence/support/normalized/hl_stats/liquidity_by_coin.json",
+      "title": "Daily slippage and depth",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Prior UTC day. Last 2026-04-03.",
+      "id": "D5",
+      "root": "evidence/support/normalized/hl_stats/open_interest.json",
+      "title": "Daily USD open interest",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Strictly prior generic apy. Native effective 2023-06-29T00Z.",
+      "id": "D6",
+      "root": "evidence/support/normalized/defillama",
+      "title": "Aave USDC rates, bridged then native",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Strictly prior generic apy.",
+      "id": "D7",
+      "root": "evidence/support/normalized/defillama",
+      "title": "Lido stETH",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Prior business observation, lag at least a calendar day. Last usable 2026-12-11.",
+      "id": "D8",
+      "root": "evidence/documents/normalized/fred/DTB3.csv",
+      "title": "FRED DTB3",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Strict prior generic apy. Common support only.",
+      "id": "D9",
+      "root": "evidence/support/normalized/defillama",
+      "title": "sUSDe and sDAI",
+      "vintage": "December 15 capture"
+    },
+    {
+      "availability": "Reuse original 14 gap windows and 176 credit matches. Six extra matches and 61 block stamps from October 15.",
+      "id": "D10",
+      "root": "evidence/route",
+      "title": "USDC deposit linkage",
+      "vintage": "December capture and historical samples"
+    },
+    {
+      "availability": "Also route/normalized/hyperliquid/meta.json. Documentation snapshot, no backdated fee verification.",
+      "id": "D11",
+      "root": "evidence/documents",
+      "title": "Venue fees, funding, liquidation, margining and asset metadata",
+      "vintage": "December 15 capture"
+    }
+  ],
+  "split_s": 1789657200,
+  "support": "checks/support_replay.json"
+}

@@ -1,0 +1,602 @@
+{
+  "balances": {
+    "S_BTC_UNITS": {
+      "count": 7631,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_ETH_UNITS": {
+      "count": 7631,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_FROZEN_EQ": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "S_HWM": {
+      "count": 7825,
+      "first": "2025-10-26T14:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_NAV": {
+      "count": 7846,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_NAVC": {
+      "count": 7828,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_PEND0": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "S_PEND1": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "S_PEND2": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "S_PEND3": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "S_RESERVE": {
+      "count": 7829,
+      "first": "2025-10-26T10:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_SHORT_B": {
+      "count": 7631,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_SHORT_E": {
+      "count": 7631,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "S_VENUE_EQ": {
+      "count": 7724,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    }
+  },
+  "counters": {
+    "SI_DEAD": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_FAILS": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_FAIL_BUDGET": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_HALTED": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_HALTS": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_LIQ": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_PENDH0": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_PENDH1": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_PENDH2": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_PENDH3": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_REARM": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_STALE_RUN": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "SI_TOPUP": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "SI_TRIM": {
+      "count": 0,
+      "first": null,
+      "last": null
+    }
+  },
+  "every_changed_input": [
+    {
+      "control": 3931.0,
+      "field": "P_SPOT_E",
+      "refreshed": 3938.25,
+      "utc": "2025-10-25T17:00:00Z"
+    },
+    {
+      "control": 111466.2,
+      "field": "P_SPOT_B",
+      "refreshed": 111600.61,
+      "utc": "2025-10-25T17:00:00Z"
+    },
+    {
+      "control": 3931.3278273173996,
+      "field": "P_PERP_E",
+      "refreshed": 3938.5784319340496,
+      "utc": "2025-10-25T17:00:00Z"
+    },
+    {
+      "control": 111474.39015739091,
+      "field": "P_PERP_B",
+      "refreshed": 111608.81003338071,
+      "utc": "2025-10-25T17:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2025-10-25T17:00:00Z"
+    },
+    {
+      "control": 3931.0,
+      "field": "P_SPOT_E",
+      "refreshed": 3938.25,
+      "utc": "2025-10-25T18:00:00Z"
+    },
+    {
+      "control": 111466.2,
+      "field": "P_SPOT_B",
+      "refreshed": 111600.61,
+      "utc": "2025-10-25T18:00:00Z"
+    },
+    {
+      "control": 3931.4297656163,
+      "field": "P_PERP_E",
+      "refreshed": 3938.6805582392244,
+      "utc": "2025-10-25T18:00:00Z"
+    },
+    {
+      "control": 111485.40769953132,
+      "field": "P_PERP_B",
+      "refreshed": 111619.84086087435,
+      "utc": "2025-10-25T18:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2025-10-25T18:00:00Z"
+    },
+    {
+      "control": 3931.0,
+      "field": "P_SPOT_E",
+      "refreshed": 3938.25,
+      "utc": "2025-10-25T19:00:00Z"
+    },
+    {
+      "control": 111466.2,
+      "field": "P_SPOT_B",
+      "refreshed": 111600.61,
+      "utc": "2025-10-25T19:00:00Z"
+    },
+    {
+      "control": 3931.2388896217,
+      "field": "P_PERP_E",
+      "refreshed": 3938.489330209275,
+      "utc": "2025-10-25T19:00:00Z"
+    },
+    {
+      "control": 111493.63886533721,
+      "field": "P_PERP_B",
+      "refreshed": 111628.08195211948,
+      "utc": "2025-10-25T19:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2025-10-25T19:00:00Z"
+    },
+    {
+      "control": 3931.0,
+      "field": "P_SPOT_E",
+      "refreshed": 3938.25,
+      "utc": "2025-10-25T20:00:00Z"
+    },
+    {
+      "control": 111466.2,
+      "field": "P_SPOT_B",
+      "refreshed": 111600.61,
+      "utc": "2025-10-25T20:00:00Z"
+    },
+    {
+      "control": 3931.2992202511,
+      "field": "P_PERP_E",
+      "refreshed": 3938.5497721073248,
+      "utc": "2025-10-25T20:00:00Z"
+    },
+    {
+      "control": 111504.9387959487,
+      "field": "P_PERP_B",
+      "refreshed": 111639.39550859849,
+      "utc": "2025-10-25T20:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2025-10-25T20:00:00Z"
+    },
+    {
+      "control": 3931.0,
+      "field": "P_SPOT_E",
+      "refreshed": 3938.25,
+      "utc": "2025-10-25T21:00:00Z"
+    },
+    {
+      "control": 111466.2,
+      "field": "P_SPOT_B",
+      "refreshed": 111600.61,
+      "utc": "2025-10-25T21:00:00Z"
+    },
+    {
+      "control": 3931.2923154496,
+      "field": "P_PERP_E",
+      "refreshed": 3938.5428545712,
+      "utc": "2025-10-25T21:00:00Z"
+    },
+    {
+      "control": 111502.50723882204,
+      "field": "P_PERP_B",
+      "refreshed": 111636.96101941177,
+      "utc": "2025-10-25T21:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2025-10-25T21:00:00Z"
+    },
+    {
+      "control": 2282.06,
+      "field": "P_SPOT_E",
+      "refreshed": 2282.42,
+      "utc": "2026-05-08T03:00:00Z"
+    },
+    {
+      "control": 79593.1,
+      "field": "P_SPOT_B",
+      "refreshed": 79642.9,
+      "utc": "2026-05-08T03:00:00Z"
+    },
+    {
+      "control": 2281.17147309282,
+      "field": "P_PERP_E",
+      "refreshed": 2281.53133292574,
+      "utc": "2026-05-08T03:00:00Z"
+    },
+    {
+      "control": 79564.7802258276,
+      "field": "P_PERP_B",
+      "refreshed": 79614.56250664398,
+      "utc": "2026-05-08T03:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2026-05-08T03:00:00Z"
+    },
+    {
+      "control": 2282.06,
+      "field": "P_SPOT_E",
+      "refreshed": 2282.42,
+      "utc": "2026-05-08T04:00:00Z"
+    },
+    {
+      "control": 79593.1,
+      "field": "P_SPOT_B",
+      "refreshed": 79642.9,
+      "utc": "2026-05-08T04:00:00Z"
+    },
+    {
+      "control": 2281.104597096314,
+      "field": "P_PERP_E",
+      "refreshed": 2281.464446379398,
+      "utc": "2026-05-08T04:00:00Z"
+    },
+    {
+      "control": 79567.120016229,
+      "field": "P_PERP_B",
+      "refreshed": 79616.903761011,
+      "utc": "2026-05-08T04:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2026-05-08T04:00:00Z"
+    },
+    {
+      "control": 2282.06,
+      "field": "P_SPOT_E",
+      "refreshed": 2282.42,
+      "utc": "2026-05-08T05:00:00Z"
+    },
+    {
+      "control": 79593.1,
+      "field": "P_SPOT_B",
+      "refreshed": 79646.15,
+      "utc": "2026-05-08T05:00:00Z"
+    },
+    {
+      "control": 2281.202204682016,
+      "field": "P_PERP_E",
+      "refreshed": 2281.562069362912,
+      "utc": "2026-05-08T05:00:00Z"
+    },
+    {
+      "control": 79561.42973040519,
+      "field": "P_PERP_B",
+      "refreshed": 79614.45862169347,
+      "utc": "2026-05-08T05:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2026-05-08T05:00:00Z"
+    },
+    {
+      "control": 2282.06,
+      "field": "P_SPOT_E",
+      "refreshed": 2282.42,
+      "utc": "2026-05-08T06:00:00Z"
+    },
+    {
+      "control": 79593.1,
+      "field": "P_SPOT_B",
+      "refreshed": 79642.9,
+      "utc": "2026-05-08T06:00:00Z"
+    },
+    {
+      "control": 2281.215356193796,
+      "field": "P_PERP_E",
+      "refreshed": 2281.5752229493723,
+      "utc": "2026-05-08T06:00:00Z"
+    },
+    {
+      "control": 79564.25472034418,
+      "field": "P_PERP_B",
+      "refreshed": 79614.03667236102,
+      "utc": "2026-05-08T06:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2026-05-08T06:00:00Z"
+    },
+    {
+      "control": 2282.06,
+      "field": "P_SPOT_E",
+      "refreshed": 2282.42,
+      "utc": "2026-05-08T07:00:00Z"
+    },
+    {
+      "control": 79593.1,
+      "field": "P_SPOT_B",
+      "refreshed": 79646.15,
+      "utc": "2026-05-08T07:00:00Z"
+    },
+    {
+      "control": 2281.169500480156,
+      "field": "P_PERP_E",
+      "refreshed": 2281.529360001892,
+      "utc": "2026-05-08T07:00:00Z"
+    },
+    {
+      "control": 79564.06288505456,
+      "field": "P_PERP_B",
+      "refreshed": 79617.09353138007,
+      "utc": "2026-05-08T07:00:00Z"
+    },
+    {
+      "control": 1.0,
+      "field": "P_STALE",
+      "refreshed": 0.0,
+      "utc": "2026-05-08T07:00:00Z"
+    },
+    {
+      "control": 2.5400270768916045e-06,
+      "field": "P_STETH_G",
+      "refreshed": 2.543376334651626e-06,
+      "utc": "2026-09-17T14:00:00Z"
+    },
+    {
+      "control": 3.089485111296142e-06,
+      "field": "P_AAVE_G",
+      "refreshed": 3.0849073886507483e-06,
+      "utc": "2026-09-17T14:00:00Z"
+    }
+  ],
+  "first_new_observation": "2026-09-17T15:00:00Z",
+  "nav": {
+    "count": 7846,
+    "first": "2025-10-25T17:00:00Z",
+    "last": "2026-09-17T14:00:00Z"
+  },
+  "panel": {
+    "P_AAVE_G": {
+      "count": 1,
+      "first": "2026-09-17T14:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "P_DEPTH_DAY": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_FUND_B": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_FUND_E": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_OI_B": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_OI_E": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_OI_STALE": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "P_PERP_B": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "P_PERP_E": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "P_SPOT_B": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "P_SPOT_E": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "P_STALE": {
+      "count": 10,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-05-08T07:00:00Z"
+    },
+    "P_STETH_G": {
+      "count": 1,
+      "first": "2026-09-17T14:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    }
+  },
+  "postings": {
+    "aave_reserve": {
+      "count": 7828,
+      "first": "2025-10-26T11:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "depeg": {
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "funding": {
+      "count": 7635,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "gas": {
+      "count": 907,
+      "first": "2025-10-26T10:00:00Z",
+      "last": "2026-09-16T12:00:00Z"
+    },
+    "perp_fees": {
+      "count": 290,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-11T15:00:00Z"
+    },
+    "price_perp": {
+      "count": 7636,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "price_spot": {
+      "count": 7631,
+      "first": "2025-10-25T17:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "slippage": {
+      "count": 286,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-11T15:00:00Z"
+    },
+    "spot_fees": {
+      "count": 290,
+      "first": "2025-11-03T16:00:00Z",
+      "last": "2026-09-11T15:00:00Z"
+    },
+    "steth_floor": {
+      "count": 7635,
+      "first": "2025-10-25T18:00:00Z",
+      "last": "2026-09-17T14:00:00Z"
+    },
+    "venue_event": {
+      "count": 0,
+      "first": null,
+      "last": null
+    }
+  },
+  "reserve_baseline": {
+    "count": 1,
+    "first": "2026-09-17T14:00:00Z",
+    "last": "2026-09-17T14:00:00Z"
+  },
+  "restored_byte_matches": {
+    "final_f": true,
+    "final_i": true,
+    "state_f": true,
+    "state_i": true,
+    "streams": true
+  }
+}

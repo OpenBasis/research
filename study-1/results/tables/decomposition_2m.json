@@ -1,0 +1,61 @@
+{
+ "final_nav": 2565275.0906765047,
+ "funding_paid_usd": -22000.89133134358,
+ "funding_received_usd": 412505.15180743166,
+ "headline_apy_geometric": 0.07410020703633236,
+ "hours": 30504,
+ "max_drawdown": -0.005937275731150771,
+ "mean_nav": 2326463.3404383184,
+ "negative_funding_hours": 3655,
+ "reconciliation_max_residual": 4.656612873077393e-10,
+ "streams": {
+  "aave_reserve": {
+   "ann_contrib": 0.022584256248614855,
+   "total_usd": 182959.38526229362
+  },
+  "basis_hedge_drift": {
+   "ann_contrib": -0.002804702958491664,
+   "total_usd": -22721.435830345028
+  },
+  "depeg": {
+   "ann_contrib": 0.0,
+   "total_usd": 0.0
+  },
+  "funding": {
+   "ann_contrib": 0.0482033117466174,
+   "total_usd": 390504.2604760881
+  },
+  "gas": {
+   "ann_contrib": -0.000968005753012953,
+   "total_usd": -7841.999999998929
+  },
+  "perp_fees": {
+   "ann_contrib": -0.0008769277481481457,
+   "total_usd": -7104.15963910578
+  },
+  "price_perp": {
+   "ann_contrib": -0.016938666162327223,
+   "total_usd": -137223.37871598837
+  },
+  "price_spot": {
+   "ann_contrib": 0.014133963203835559,
+   "total_usd": 114501.94288564334
+  },
+  "slippage": {
+   "ann_contrib": -5.912300606123326e-05,
+   "total_usd": -478.9667954854849
+  },
+  "spot_fees": {
+   "ann_contrib": -0.0019481741322645587,
+   "total_usd": -15782.531764573254
+  },
+  "steth_floor": {
+   "ann_contrib": 0.005646149562176299,
+   "total_usd": 45740.53896763154
+  },
+  "venue_event": {
+   "ann_contrib": 0.0,
+   "total_usd": 0.0
+  }
+ }
+}

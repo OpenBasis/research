@@ -1,0 +1,17 @@
+{
+ "apy_mean": 0.07945159013533196,
+ "apy_p1": 0.05901400254129272,
+ "apy_p5": 0.06722010353557101,
+ "apy_p50": 0.07952128210597964,
+ "beats_floor_share": 1.0,
+ "block_hours": 168,
+ "excess_p5": 0.020000544936833238,
+ "floor_apy_p1": 0.04381353517412577,
+ "floor_apy_p5": 0.04523754690516029,
+ "floor_apy_p50": 0.04866338073572342,
+ "paths": 1000,
+ "paths_failed_status": 0,
+ "paths_with_halt": 59,
+ "paths_with_liquidation": 0,
+ "seed": 20230623
+}

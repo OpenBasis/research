@@ -1,0 +1,45 @@
+{
+  "builds": {
+    "one": {
+      "core_end_utc": "2026-12-16T05:01:57Z",
+      "core_sha256": "f5ff8d0c46328655c70fed7527d15466d8d7560c25c95f906091c56da0dbe445",
+      "end_utc": "2026-12-16T05:04:31Z",
+      "environment_sha256": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a",
+      "final_start_utc": "2026-12-16T05:01:59Z",
+      "manifest_sha256": "0853598081b349f7c5f30a7506232c7758c09135ac6ea6f305342ba9f321978b",
+      "outputs": 76,
+      "start_utc": "2026-12-16T04:59:16Z"
+    },
+    "two": {
+      "core_end_utc": "2026-12-16T05:01:57Z",
+      "core_sha256": "f5ff8d0c46328655c70fed7527d15466d8d7560c25c95f906091c56da0dbe445",
+      "end_utc": "2026-12-16T05:04:31Z",
+      "environment_sha256": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a",
+      "final_start_utc": "2026-12-16T05:01:59Z",
+      "manifest_sha256": "0853598081b349f7c5f30a7506232c7758c09135ac6ea6f305342ba9f321978b",
+      "outputs": 76,
+      "start_utc": "2026-12-16T04:59:16Z"
+    }
+  },
+  "changed_outputs": [
+    "ASSUMPTIONS.md",
+    "CLAIMS.md",
+    "DATA_APPENDIX.md",
+    "PUBLICATION.md",
+    "REPORT.md"
+  ],
+  "checked_utc": "2026-12-16T05:05:03Z",
+  "checksums": {
+    "check.log": "89c5db1088b37ef7d4748f6f1fd1e6e70509e3f193f45717ff4da33516136253",
+    "check.py": "e35147ad231ce5f54ae1b6bd616577f20545d358094545bc4300985d9d7dabe5",
+    "one-complete.log": "e108975b3c8980d38ae2dc7a6baf25c02abfbfcbf23d6832d893520b708e3675",
+    "one-core.log": "93baff7b0b020310888a03e9cb212f371a10d0f34c7a690b4c225956a7d23c12",
+    "two-complete.log": "a8acb7ab47d279e546509795d0fa5883c9b22f4074d7be5b9f680140ff498f4c",
+    "two-core.log": "3c45d1d539a5aef4ecac4b77bb0eb7cb74ceddb7b3b319dec518771f476bc792"
+  },
+  "renderer_commit": "0cc9001e6ec5236b0021b21b65f86f7ddb19e65a",
+  "renderer_sha256": "e2fac569052aa4faa7a5db88112a49ecd8e62c1b106ea173b40c5e93a6c2310b",
+  "reviewed_manifest_sha256": "ce8d17ff3244fb1f1dbb715c7f865058a82a073adf73761ee7ee0d32317353bf",
+  "reviewed_revision": "66b4549160b6936d081cb83fb66ef6dd1438596b",
+  "unchanged_outputs": 71
+}

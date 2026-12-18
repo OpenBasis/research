@@ -1,0 +1,87 @@
+{
+  "builds": {
+    "one": {
+      "complete_started_utc": "2026-12-15T17:23:01Z",
+      "control_files": 99,
+      "core_sha256": "f5ff8d0c46328655c70fed7527d15466d8d7560c25c95f906091c56da0dbe445",
+      "core_started_utc": "2026-12-15T17:16:53Z",
+      "environment_sha256": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a",
+      "finished_utc": "2026-12-15T17:25:41Z",
+      "manifest_sha256": "ce8d17ff3244fb1f1dbb715c7f865058a82a073adf73761ee7ee0d32317353bf",
+      "outputs": 76
+    },
+    "two": {
+      "complete_started_utc": "2026-12-15T17:23:01Z",
+      "control_files": 99,
+      "core_sha256": "f5ff8d0c46328655c70fed7527d15466d8d7560c25c95f906091c56da0dbe445",
+      "core_started_utc": "2026-12-15T17:16:53Z",
+      "environment_sha256": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a",
+      "finished_utc": "2026-12-15T17:25:41Z",
+      "manifest_sha256": "ce8d17ff3244fb1f1dbb715c7f865058a82a073adf73761ee7ee0d32317353bf",
+      "outputs": 76
+    }
+  },
+  "checked_utc": "2026-12-15T17:25:55+00:00",
+  "checksums": {
+    "director-halt-evidence.csv": "f83abe27f36664902ce02fdf1378de3ae8aa55a4f7582b21f630b94ac6d14cdb",
+    "mutation_check.py": "ae065b6f78122a359174d4581356aec15a7ed5fbcc54b484ada4fbe6dc32b652",
+    "mutations.log": "6670303262405177e1c33d37c9c46fe943731f5fa855431f6dd3e6b3fde0d9e6",
+    "one-complete.log": "6ff1385da055662d09d5dba74f80d82f668a864fd1c512e41c821234a697d731",
+    "one-core.log": "c63de97ab888d7cf72ac5d54a66a5e9ac343c570e73a986d58134b23a75721e6",
+    "one-environment.json": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a",
+    "two-complete.log": "6038306cc56a8bc6e2f6e3e0887e0c8a435c59f21eb7286e2a581a3cc87b4cbc",
+    "two-core.log": "232b477bff589e72585bcd0b77320b8d01620e8b6098af088aa9f42dc39bec52",
+    "two-environment.json": "c3cac34cc0870b88bd7e3b730db2901a799339516e64b5ef6887a9ec1ce68d5a"
+  },
+  "code_sha256": {
+    "build.py": "bedd797043172119dd8fd100189702aa5e93ef7bf70299550c1233e0219bc4a3",
+    "checks/exposure.py": "ceb8beb0a9e67626ef825024d9a82eedf81c7fa9709f777dd2d1dd90e98d6a5e",
+    "checks/revision.py": "fa77c1bd3315d1268ef1562b164c6e48f89d3ee1d63802e57d653adf2cc6cdd2",
+    "checks/sources.py": "e9acb24bfb1a1b4ad3a28b02cfb4831f19bc3128591221f71f3f7a319e948bea",
+    "checks/supplementary.py": "32dd23d4fc413e3f3f66343574d37dd7b8a9936d9077615b91ed64c8bf721c85",
+    "diagnostics.py": "a1e2d34828cbdd3ea5a57e61db108d6b17ee390c6bf65d893da554733c88ec18",
+    "figures.py": "ba78ab81d7000143d3bc3991e2ce74052e778c659cf820a7787ee061e2c9edb9",
+    "render.py": "d62323e9514a0caf685498cd530b9f1bd5a7937107c1994a205bff9a39558760"
+  },
+  "comparison_to_first_submission": {
+    "added": [
+      "validation/exposure.json",
+      "validation/exposure_down.csv",
+      "validation/exposure_halts.csv",
+      "validation/exposure_hourly.csv.gz",
+      "validation/notice_reconciliation.csv",
+      "validation/reserve_extension_requests.csv",
+      "validation/reserve_native_observations.csv",
+      "validation/revision.json"
+    ],
+    "unchanged": 62,
+    "updated": [
+      "ASSUMPTIONS.md",
+      "CLAIMS.md",
+      "DATA_APPENDIX.md",
+      "PUBLICATION.md",
+      "REPORT.md",
+      "validation/source_clock.json"
+    ]
+  },
+  "differences_between_runs": [],
+  "director_trace": {
+    "file": "director-halt-evidence.csv",
+    "matched_fields": {
+      "eth_unhedged_pct_before_halt": "last_pct",
+      "halt": "halt",
+      "peak": "peak",
+      "peak_eth_unhedged_pct": "max_pct",
+      "peak_to_halt_hours": "peak_to_halt_hours",
+      "peak_to_halt_loss_usd": "peak_to_halt_loss_usd",
+      "peak_to_halt_trading_cost_usd": "cost_usd",
+      "simultaneous_buy_and_C5_trim_hours": "buy_trim_hours",
+      "simultaneous_cost_before_halt_usd": "buy_trim_cost_usd",
+      "trajectory_sha256": "trajectory_sha256"
+    },
+    "paths": 59
+  },
+  "matching_outputs": 76,
+  "same_cores": true,
+  "scope": "Same host. Internal reproducibility and regression checks only. The reviewer determines the disposition."
+}

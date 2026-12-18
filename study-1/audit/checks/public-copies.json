@@ -1,0 +1,135 @@
+{
+  "RESPONSE.md": {
+    "added_notice": true,
+    "edition": "reader edition",
+    "editorial_changes": [
+      "Reader edition notice and direct link to full transcription",
+      "Response context and source reference",
+      "Response summary in place of the historical process description",
+      "Clarified the status at the time of submission or correction"
+    ],
+    "original_bytes": 8963,
+    "original_sha256": "ea08dc623a92b208850508b7cd99d20d8274ded3e8fe12ec536b966601f99ca7",
+    "published_sha256": "9aa74ef7b33b512774767b75cab0a48af4ada17677b243863e02f1b80e5be7dd",
+    "substitutions": {
+      "historical links rendered as text": 27
+    },
+    "transcription": "RESPONSE.transcript.md"
+  },
+  "RESPONSE.transcript.md": {
+    "added_notice": true,
+    "edition": "historical transcription",
+    "original_bytes": 8963,
+    "original_path": "RESPONSE.md",
+    "original_sha256": "ea08dc623a92b208850508b7cd99d20d8274ded3e8fe12ec536b966601f99ca7",
+    "published_sha256": "f7e6b552c5d73cd9715989ad251bfdea19f55c73e31d27d33d6183a9f0b6aae4",
+    "substitutions": {
+      "historical links rendered as text": 27
+    }
+  },
+  "ROUND_2.md": {
+    "added_notice": true,
+    "edition": "reader edition",
+    "editorial_changes": [
+      "Reader edition notice and direct link to full transcription",
+      "Description of the two builds and balance checks",
+      "Response summary in place of the historical process description",
+      "Clarified the status at the time of submission or correction"
+    ],
+    "original_bytes": 4484,
+    "original_sha256": "642db38fb8c78812f776f06087864d4abbb5cf0138ef3fa3e4e04c40b8e598b0",
+    "published_sha256": "0a7cfb796969455ea88085d359a4ed624c5f32418373d24c70c9f6fec7ac9d3b",
+    "substitutions": {
+      "historical links rendered as text": 15,
+      "references redirected to historical copies": 2
+    },
+    "transcription": "ROUND_2.transcript.md"
+  },
+  "ROUND_2.transcript.md": {
+    "added_notice": true,
+    "edition": "historical transcription",
+    "original_bytes": 4484,
+    "original_path": "ROUND_2.md",
+    "original_sha256": "642db38fb8c78812f776f06087864d4abbb5cf0138ef3fa3e4e04c40b8e598b0",
+    "published_sha256": "cd5159faed5f90af77cd9481e1aea9b1b60d42f7007a71fc14375452882cb233",
+    "substitutions": {
+      "historical links rendered as text": 15,
+      "references redirected to historical copies": 2
+    }
+  },
+  "round-1/AUDIT_RESPONSE.md": {
+    "added_notice": true,
+    "edition": "reader edition",
+    "editorial_changes": [
+      "Reader edition notice and direct link to full transcription",
+      "Technical review heading",
+      "Review scope summary",
+      "Removed historical description of the document as unedited"
+    ],
+    "original_bytes": 46111,
+    "original_sha256": "652a91c0eb3a7662dce32aba3070d9eb6fb3cd853a6e9c470cf2b644536383f8",
+    "published_sha256": "f6ce1d01398f6fa4abe311836730884daf6d2c5d9bfbd6fc077f86bb1762c176",
+    "substitutions": {
+      "historical links rendered as text": 44,
+      "workstation roots masked": 45
+    },
+    "transcription": "round-1/AUDIT_RESPONSE.transcript.md"
+  },
+  "round-1/AUDIT_RESPONSE.transcript.md": {
+    "added_notice": true,
+    "edition": "historical transcription",
+    "original_bytes": 46111,
+    "original_path": "round-1/AUDIT_RESPONSE.md",
+    "original_sha256": "652a91c0eb3a7662dce32aba3070d9eb6fb3cd853a6e9c470cf2b644536383f8",
+    "published_sha256": "9b939565bde71fcc390072b1a2de0b8da900355f557cd24a4c1091b403f15bdd",
+    "substitutions": {
+      "historical links rendered as text": 44,
+      "workstation roots masked": 45
+    }
+  },
+  "round-1/audit-evidence/notes/test_plan.md": {
+    "added_notice": true,
+    "original_bytes": 6310,
+    "original_sha256": "6e24b59c0019f62b13bf3fa6fe3f274e4af26d9c9177d6070f594ef76aec9c01",
+    "published_sha256": "2bb2be0e9a20c854af1171a354c6090cda2acd476984e4de34b65ff528b244e4",
+    "substitutions": {}
+  },
+  "round-2/AUDIT_RESPONSE.md": {
+    "added_notice": true,
+    "edition": "reader edition",
+    "editorial_changes": [
+      "Reader edition notice and direct link to full transcription",
+      "Technical review heading",
+      "Review scope summary"
+    ],
+    "original_bytes": 41721,
+    "original_sha256": "2eee0aeda3e37d49dee9550b7cde156b6287d62d2ebeb86385e04e8da1f41e5c",
+    "published_sha256": "a4c215f790d6d3e2791d020b1c34fbde6a842d5560cfc6e40da8118d3bd75c99",
+    "substitutions": {
+      "historical links rendered as text": 31,
+      "workstation roots masked": 2
+    },
+    "transcription": "round-2/AUDIT_RESPONSE.transcript.md"
+  },
+  "round-2/AUDIT_RESPONSE.transcript.md": {
+    "added_notice": true,
+    "edition": "historical transcription",
+    "original_bytes": 41721,
+    "original_path": "round-2/AUDIT_RESPONSE.md",
+    "original_sha256": "2eee0aeda3e37d49dee9550b7cde156b6287d62d2ebeb86385e04e8da1f41e5c",
+    "published_sha256": "dc70385f713165fa2f5267d5c8300fca99572a80d5cbefc0eec173db9e7412e6",
+    "substitutions": {
+      "historical links rendered as text": 31,
+      "workstation roots masked": 2
+    }
+  },
+  "round-2/audit-evidence/TEST_PLAN.md": {
+    "added_notice": true,
+    "original_bytes": 13215,
+    "original_sha256": "8c2148bf2252f847b0f7e1ce391d11fe978b71954dd94778c0bf0d57b963e2f3",
+    "published_sha256": "0f260b617166bddda83ffde5939f4e705819a14f2e0510165a6acf9bdd27ece7",
+    "substitutions": {
+      "workstation roots masked": 1
+    }
+  }
+}

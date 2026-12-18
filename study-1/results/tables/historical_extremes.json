@@ -1,0 +1,38 @@
+{
+ "1h": {
+  "down": {
+   "basket_return": -0.05862065607220657,
+   "end_hour": 14186,
+   "start_hour": 14185
+  },
+  "up": {
+   "basket_return": 0.05948804258159912,
+   "end_hour": 15762,
+   "start_hour": 15761
+  }
+ },
+ "24h": {
+  "down": {
+   "basket_return": -0.20723576474165717,
+   "end_hour": 9829,
+   "start_hour": 9805
+  },
+  "up": {
+   "basket_return": 0.1410433827114106,
+   "end_hour": 27707,
+   "start_hour": 27683
+  }
+ },
+ "4h": {
+  "down": {
+   "basket_return": -0.10377098333646795,
+   "end_hour": 9818,
+   "start_hour": 9814
+  },
+  "up": {
+   "basket_return": 0.1054662998676883,
+   "end_hour": 14850,
+   "start_hour": 14846
+  }
+ }
+}

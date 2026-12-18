@@ -1,0 +1,7 @@
+anchor,index,hour,entered_as,status
+pre_extreme_1h_down,14184,2025-02-03T00:00:00Z,pre_extreme_1h_down,selected
+pre_extreme_1h_up,15760,2025-04-09T16:00:00Z,pre_extreme_1h_up,selected
+pre_extreme_24h_down,9804,2024-08-04T12:00:00Z,pre_extreme_24h_down,selected
+pre_extreme_24h_up,27682,2026-08-19T10:00:00Z,pre_extreme_24h_up,selected
+pre_extreme_4h_down,9813,2024-08-04T21:00:00Z,pre_extreme_4h_down,selected
+pre_extreme_4h_up,14845,2025-03-02T13:00:00Z,pre_extreme_4h_up,selected

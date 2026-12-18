@@ -1,0 +1,34 @@
+{
+ "deadman_engaged_hours": 0,
+ "depth_oi_stale_hours": 6095,
+ "gap_census": {
+  "funding_BTC_missing_hours": 3,
+  "funding_ETH_missing_hours": 3,
+  "spot_BTC_missing_hours": 0,
+  "spot_ETH_missing_hours": 0
+ },
+ "halts": 0,
+ "liquidations": 0,
+ "perp_reconstruction_validation": {
+  "BTC": {
+   "max_abs_bps": 27.251370929512,
+   "mean_bps": -9.044778202345496,
+   "n_overlap": 4987,
+   "rmse_bps": 10.388453709609644
+  },
+  "ETH": {
+   "max_abs_bps": 26.456641496886956,
+   "mean_bps": -8.696804597270681,
+   "n_overlap": 4987,
+   "rmse_bps": 9.981168196951783
+  }
+ },
+ "stale_hours": 3,
+ "topups": 4141,
+ "trims": 812,
+ "window": {
+  "end": "2026-12-14T23:00:00Z",
+  "hours": 30504,
+  "start": "2023-06-23T00:00:00Z"
+ }
+}
