@@ -11,11 +11,11 @@ What would a dollar committed to the trade have earned after costs? The model bo
 | Full history, annualized growth after modeled costs | 7.41% | 4.87% |
 | Additional 2,121 hours, cumulative growth | 0.476% | 0.850% |
 
-![During the full simulation a dollar grew to $1.2826 under the baseline and $1.1799 in reserve.](results/figures/one-dollar.png)
+![During the full simulation a dollar grew to $1.2826 under the baseline and $1.1799 in reserve.](figures/one-dollar.svg)
 
 **Why did the reserve lead in the added months?** Staking added ETH that the existing short did not cover. As ETH fell, the extra ETH lost $18,433 in value during the added hours, absorbing most of the $20,219 in net funding. [See the attribution and chart](results/REPORT.md#the-new-months-earned-less-than-the-reserve).
 
-![From the September boundary the reserve rose 0.850% and the baseline rose 0.476%.](results/figures/extension.png)
+![From the September boundary the reserve rose 0.850% and the baseline rose 0.476%.](figures/extension.svg)
 
 Both daily depth and open interest end on 3 April 2026. The simulation carried those observations through every added hour. Open positions were marked at the end without charging a final exit. Executable prices, reserve withdrawals and live returns remain unverified. The [report](results/REPORT.md) also covers the weaker comparison with sUSDe, drawdown halts and the loss under a prolonged venue outage.
 
@@ -28,7 +28,7 @@ python3 -I -B verify.py
 python3 -I -B audit/checks/compare.py
 ```
 
-The first command checks the files and recalculates headline figures from the published outputs. The second compares the archived review records. [Source and software tests](SOURCE.md) explain how to regenerate both charts. A complete replay of the historical model requires additional archived inputs, some of which are withheld. See the [data guide](DATA.md).
+The first command checks the files and recalculates headline figures from the published outputs. The second compares the archived review records. The two charts above use the [hourly balances](verification/equity.csv.gz). [Source and software tests](SOURCE.md) explain how to regenerate the original PNG figures. A complete replay of the historical model requires additional archived inputs, some of which are withheld. See the [data guide](DATA.md).
 
 ## Follow the evidence
 
