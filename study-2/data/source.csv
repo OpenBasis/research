@@ -1,0 +1,33 @@
+source,bytes,sha256,public_file,treatment
+CLAIMS.md,4529,8fd966786795efba99b2dbed4b686f48be00c10e547bef1e8a95785e8c4ec6a9,,Internal test map. See verification/README.md for public coverage.
+DESIGN.md,54194,e2c3ceedb17701c8df11c814b2a1573675660a400e29673894fc52bb43c5ad11,DESIGN.md,Byte copy
+EVIDENCE.json,9443,f8956af68107bb9cc450571db06172df8bd48feadcfe10bf08128c2ffe62836b,,Internal build log and evidence map. See data/products.json for the reviewed product inventory.
+FINDINGS.md,18284,569f1b7724dd1ff3ed6bd0313fc707314963c226d89280f06a6b478c7798c499,,Private submission narrative. See results/REPORT.md for the publication account.
+README.md,12302,657ee0420444e8cfcc22833bbe5a4aae51fb21f16deb06fa4881129a8dbc2640,,Internal reproduction and preparation record. See SOURCE.md and verification/README.md for the public procedure and its limits.
+REPORTING.json,4300,0d5e674085aa8aabd00ffad525e152d61f448cacd1986f9bbe6706f2b07e9b65,,Internal correction receipts and logs. See the review record for the chronology.
+SEAL.md,734,748e8e62093dc04708c8991824a9fb3d9edf6fd72a73f7fb5c0983dfe7529fd5,SEAL.md,Byte copy
+backing.py,5118,ced96c6b2738aa137fb38b640a5a5239f1cc2440d894bc5bfa303e8214427125,code/backing.py,Byte copy
+build.py,4413,6543e9033d4a4a3c0647785bf833e3d72355226860e6eb28dd294e5ca6a6f7a4,code/build.py,Byte copy
+capture.py,6064,d4627d231aa4949f17d402a4ae25bee931e999916ea512b091604bfed808c4ef,code/capture.py,Byte copy
+cases.py,9046,d972ba03cb316afe06f2c126643294a7662d5beb0a72146e7a971b72106b4c89,code/cases.py,Byte copy
+compose.py,5725,0a2f5c22fc08a8d256e67b282c1a1a0f6249bf9a21d89b06aaceb1a8e6d6c8b0,code/compose.py,Byte copy
+criteria.py,966,43fb018d4ee75e945dbd003d809ae414abdfc31a571fe4e881a5f94263c1e61d,code/criteria.py,Byte copy
+crosscheck.py,6336,b9d2bb1d2eac042e967f163087236d206ad1179fe9cfd3a59d858d37d13da342,code/crosscheck.py,Byte copy
+delay.py,3449,52c5767755bd41b0f080da04155b8b958e3d8dfd83231850914de82f32415c6d,code/delay.py,Byte copy
+experiment.py,7259,4e99fc9f47e5ab5ec129d69da4834a316bb697dcf8eb5deb7e82ed0f238f5507,code/experiment.py,Byte copy
+fixtures.py,10866,9040b53ca0cf8028787fc1199d31e6b3ad53537220600232a986a4b5473595ad,code/fixtures.py,Byte copy
+historical.py,18642,c0081e26e136d02d9ee5b8ddca82d75ea58aafee447118c6249be4cae4fe0078,code/historical.py,Byte copy
+ledger.py,13069,e516f31fa75e9983292b1a0892ff33e710cc0e97d2dd0831df53867c67717096,code/ledger.py,Byte copy
+measure.py,16257,dbbd83726ca444a2e30bf533df968e07490cdd24f8725064788a7fcfaa5c8b86,code/measure.py,Byte copy
+policy.py,11530,6b615ecd2411608394ccbc6cbf8a98dcdd378b4419b34ad183161800491d71df,code/policy.py,Byte copy
+rebuild.py,4216,76ea55726b80e1872e74e339937a841f878184570102a5fb5e8f860f65fb8d42,code/rebuild.py,Byte copy
+reference/README.md,791,921df7a1925bb213c35d36a7f94233698e022fa063cb1af86b72b4f106427a86,code/reference/README.md,Byte copy
+reference/SHA256SUMS,581,ae63b49d620ca41e2be4c13f187208529405a31122e89ca1a69dcf04f34db6ca,code/reference/SHA256SUMS,Byte copy
+reference/environment.json,936,062da62b07f15e25ed86e5b16b6c3e56c38b2bbbb25b69f4fa959372f4ccc42e,code/reference/environment.json,Byte copy
+reference/inputs.json,73315,253f9bc4b85b69d986c71e76b721779cf0c9c1dc7a6e68f81e5664fa68532038,code/reference/inputs.json,Byte copy
+reference/original-register.csv,187934,4fd6adc44ceac67901a66e5aedc3fa47066f71ae76c8571e5b74a107943617d9,code/reference/original-register.csv,Byte copy
+reference/requirements.lock,327,b4b1da1b12dd1aeda3ff35f5039640dd2e6da462b45698d4755b947e9c9744d6,code/reference/requirements.lock,Byte copy
+reference/result_hashes.json,7726,0853598081b349f7c5f30a7506232c7758c09135ac6ea6f305342ba9f321978b,code/reference/result_hashes.json,Byte copy
+reference/source-identity.json,852,a3ee8a14767612ac33d394d1d054e9e5396925d22117c18462bb22c4cfef7c71,code/reference/source-identity.json,Byte copy
+reporting_tests.py,3758,132f8ed7ebeeecb1b93e3bb459e2fae7af298b68bbd2d03de7f44d6c65635469,code/reporting_tests.py,Byte copy
+summarize.py,11186,e08f118206c8c7980b278af0bd7c38de48e687a6a9af3f1f58184cef98e789bc,code/summarize.py,Byte copy
