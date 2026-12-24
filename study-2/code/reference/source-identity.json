@@ -1,0 +1,20 @@
+{
+  "manifest_files": {
+    "inputs": 659,
+    "results": 76
+  },
+  "matched_cross_edition_reference_files": 7,
+  "private_commit": "a0f6cee498d64e20919299548440cd5959dad4b1",
+  "private_reference_hashes": {
+    "DESIGN.md": "e9540bd40d756470cc771a48867a9448c02b259af103a275360dbe3ac52e1bc5",
+    "inputs/inputs.json": "253f9bc4b85b69d986c71e76b721779cf0c9c1dc7a6e68f81e5664fa68532038",
+    "result_hashes.json": "0853598081b349f7c5f30a7506232c7758c09135ac6ea6f305342ba9f321978b"
+  },
+  "private_tracked_files": 829,
+  "public_checksums": 165,
+  "public_commit": "1df23527c27a63e89cb7514137a9ece0d5743034",
+  "public_register_records": 829,
+  "public_study_files": 166,
+  "scope": "Study 1 file identity only. No model executed. No Study 2 result or verdict.",
+  "study_zip_sha256": "edb39dc5c2860d67b23855b78f56e71188026842bddc28a48d852fa609586e4b"
+}

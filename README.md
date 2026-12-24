@@ -4,16 +4,23 @@ We study what an ETH and BTC basis trade would earn, what could go wrong and whi
 
 | Study | Question | Review record |
 | --- | --- | --- |
-| [0 · ETH/BTC Perpetual Funding on Hyperliquid](study-0/reports/STUDY_0.md) | How much did a dollar of short exposure receive in funding? How long did shorts sometimes have to pay? | [2 rounds · 4 findings addressed](study-0/reports/STUDY_0.md#11-audit-process) |
+| [2 · The Staking Hedge](study-2/) | How much of the gap between ETH held and ETH sold short could a daily check close while preserving the baseline return? | [1 round · 5 findings addressed](study-2/audit/README.md) |
 | [1 · The Basis Trade Baseline](study-1/) | How much did a dollar of total starting capital earn after modeled costs, compared with leaving it in reserve? | [2 rounds · 9 findings addressed](study-1/audit/README.md) |
+| [0 · ETH/BTC Perpetual Funding on Hyperliquid](study-0/reports/STUDY_0.md) | How much did a dollar of short exposure receive in funding? How long did shorts sometimes have to pay? | [2 rounds · 4 findings addressed](study-0/reports/STUDY_0.md#11-audit-process) |
 
 ## How to read the archive
+
+[Study 2](study-2/results/REPORT.md) tested a daily check on the ETH earned from staking. In the historical simulation, the average value of unmatched ETH fell from 0.754% to 0.0039% of portfolio equity, a 99.48% reduction using unrounded figures. Annualized growth after modeled costs rose from 7.4100% to 7.6945%. The hedge earned less on 313 of 1,000 resampled paths. [Check the Study 2 figures](study-2/verification/README.md) from the repository root with Python 3.10 or later.
+
+```sh
+python3 -I -B study-2/verify.py
+```
 
 [Study 0](study-0/) describes gross funding on short notional. It measured a market rate and did not simulate an invested portfolio.
 
 [Study 1](study-1/results/REPORT.md) follows both sides of the trade, margin, staking and the reserve. The full simulation finished ahead of the reserve. The reserve led over the added months. Its return on total capital has a different denominator from Study 0’s funding rate.
 
-To [check the published calculations](study-1/verification/README.md) from this directory, use Python 3.10 or later.
+To [check the Study 1 calculations](study-1/verification/README.md) from this directory, use Python 3.10 or later.
 
 ```sh
 python3 -I -B study-1/verify.py

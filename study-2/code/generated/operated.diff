@@ -1,0 +1,364 @@
+--- registered core.py:77
++++ operated.py
+@@ -1,6 +1,9 @@
++from policy import *
++from engine.core import _slip_frac
++@njit
+ def run_engine(panel, ovl, slip_e, slip_b, params,
+                state_f, state_i, t_start, t_end, fresh_init,
+-               out_streams, out_state_f, out_state_i, record):
++               out_streams, out_state_f, out_state_i, record, hedge, screen, labels, tr, tape, cursor):
+     """Advance the book hour by hour over [t_start, t_end).
+ 
+     state_f/state_i are mutated in place (entry state = end of t_start-1).
+@@ -10,6 +13,17 @@
+     si = state_i
+ 
+     for t in range(t_start, t_end):
++        r=tr[t]
++        r[W],r[H],r[PENDING_ETH]=labels[0],labels[1],labels[2]
++        transition=si[3] != int(ovl[t,3]>0.)
++        if r[PENDING_ETH]>0.:
++            r[STORED_Q]=r[PENDING_ETH]
++            r[CURRENT_SIGNAL_ID]=((t-1)//24)*24+1
++            if t%24==0:
++                r[EXPIRED]=r[PENDING_ETH]
++                r[PENDING_ETH]=0.
++        if not np.isfinite(panel[t,8]) or not np.isfinite(panel[t,9]) or min(panel[t,8],panel[t,9])<0.:
++            raise ValueError("unknown open interest")
+         # ---------------- marks at t and t-1 (overlay price-level multipliers)
+         pe = panel[t, C.P_SPOT_E] * ovl[t, C.O_PXMULT_E]
+         pb = panel[t, C.P_SPOT_B] * ovl[t, C.O_PXMULT_B]
+@@ -68,6 +82,9 @@
+                 u_new = u_old * (1.0 + g)
+                 sf[C.S_ETH_UNITS] = u_new
+                 st[C.ST_STETH] += u_new * pe0 - u_old * pe0
++                if not np.isfinite(u_new) or u_new<0.:
++                    raise ValueError("invalid accrued spot")
++                r[W]=min(u_new,max(0.,r[W]+(u_new-u_old)))
+             # Aave growth on reserve
+             ga = panel[t, C.P_AAVE_G] * floor_mult
+             if ga != 0.0 and sf[C.S_RESERVE] > 0.0:
+@@ -91,9 +108,13 @@
+                     sf[C.S_VENUE_EQ] = e_old + dmtm
+                     st[C.ST_PRICE_PERP] += (sf[C.S_VENUE_EQ] - e_old) * q
+ 
++        r[SIGNED_W_BEFORE]=r[W]-r[H]
+         # ---------------- venue death / recovery transitions (overlay-driven)
+         if ovl[t, C.O_VENUE_DEAD] > 0.0 and si[C.SI_DEAD] == 0:
+             si[C.SI_DEAD] = 1
++            r[VOID_ETH],r[VOID_BTC]=sf[4],sf[5]
++            r[H]=0.
++            cancel(r,1)
+             # freeze equity (written down to 0 in NAV), void shorts at current mark
+             e_old = sf[C.S_VENUE_EQ]
+             sf[C.S_FROZEN_EQ] = e_old
+@@ -127,6 +148,8 @@
+                         si[C.SI_FAILS] += 1
+                         r_old = sf[C.S_RESERVE]
+                         sf[C.S_RESERVE] = r_old + amt
++                        r[REFUND0+slot]=amt
++                        r[FAILURES]+=1
+                         st[C.ST_GAS] += (0.0 - p_old) * q + (sf[C.S_RESERVE] - r_old) * q
+                     else:
+                         # C4/A7 (R1-B02): the credit posts at most up to the
+@@ -142,6 +165,8 @@
+                             allowed = 0.0
+                         credit = amt if amt < allowed else allowed
+                         excess = amt - credit
++                        r[CREDIT0+slot]=credit
++                        r[REFUND0+slot]=excess
+                         e_old = sf[C.S_VENUE_EQ]
+                         sf[C.S_VENUE_EQ] = e_old + credit
+                         st[C.ST_GAS] += (0.0 - p_old) * q + (sf[C.S_VENUE_EQ] - e_old) * q
+@@ -156,6 +181,10 @@
+             if s_usd > 0.0 and sf[C.S_VENUE_EQ] < params[C.PR_MAINT] * s_usd:
+                 si[C.SI_LIQ] += 1
+                 day = int(panel[t, C.P_DEPTH_DAY])
++                log_shorts(tape,cursor,t,6,sf,ppe,ppb,slip_e,slip_b,day,params,cost_mult)
++                r[H]=0.
++                r[LIQ]=1.
++                cancel(r,2)
+                 fee = params[C.PR_FEE_PERP] * s_usd * cost_mult
+                 sl = (_slip_frac(slip_e, day, sf[C.S_SHORT_E] * ppe) * sf[C.S_SHORT_E] * ppe
+                       + _slip_frac(slip_b, day, sf[C.S_SHORT_B] * ppb) * sf[C.S_SHORT_B] * ppb) * cost_mult
+@@ -183,6 +212,14 @@
+         if ovl[t, C.O_LATENCY] >= 0.0:
+             lat = ovl[t, C.O_LATENCY]
+         day = int(panel[t, C.P_DEPTH_DAY])
++        r[DECISION]=nav
++        r[CARRY]=panel[t,12]
++        r[DELAY]=lat
++        r[PRINCIPAL_BEFORE_ACTIONS]=backing(sf,r,pe)
++        if r[PRINCIPAL_BEFORE_ACTIONS]>1e-8:
++            cancel(r,7)
++        if stale:
++            r[STALE_DEFICIT]=max(0.,r[H]-r[W],sf[4]-sf[2])
+ 
+         if not deadman and not stale:
+             # ------------ re-arm counting (before the halt trigger, so the halt
+@@ -192,6 +229,7 @@
+                 if si[C.SI_REARM] >= int(params[C.PR_REARM_H]):
+                     si[C.SI_HALTED] = 0
+                     sf[C.S_HWM] = nav  # operator accepts new baseline (C6)
++                    r[REARM]=1.
+             # ------------ HWM / drawdown halt (C6: full de-risk)
+             if nav > sf[C.S_HWM]:
+                 sf[C.S_HWM] = nav
+@@ -199,6 +237,11 @@
+                 si[C.SI_HALTED] = 1
+                 si[C.SI_HALTS] += 1
+                 si[C.SI_REARM] = 0
++                r[HALT]=1.
++                cancel(r,3)
++                log_shorts(tape,cursor,t,5,sf,ppe,ppb,slip_e,slip_b,day,params,cost_mult)
++                r[W]=0.
++                r[H]=0.
+                 # close shorts (taker)
+                 if alive:
+                     s_usd = sf[C.S_SHORT_E] * ppe + sf[C.S_SHORT_B] * ppb
+@@ -224,6 +267,7 @@
+                         r_old = sf[C.S_RESERVE]
+                         sf[C.S_RESERVE] = r_old - params[C.PR_GAS_LEG] * params[C.PR_ROUTE_LEGS] * cost_mult
+                         st[C.ST_GAS] += (sf[C.S_RESERVE] - r_old) * q
++                        r[WITHDRAWAL]=e_old
+                 # sell all spot to reserve (spot cost C9)
+                 for a in range(2):
+                     u = sf[C.S_ETH_UNITS] if a == 0 else sf[C.S_BTC_UNITS]
+@@ -231,6 +275,7 @@
+                     if u > 0.0:
+                         notional = u * p
+                         cost = params[C.PR_FEE_SPOT] * notional * cost_mult
++                        logfill(tape,cursor,t,5,a,-u,0.,notional,0.,cost,0.,0.)
+                         if a == 0:
+                             sf[C.S_ETH_UNITS] = 0.0
+                         else:
+@@ -240,6 +285,9 @@
+                         sf[C.S_RESERVE] = r_old + notional / q - cost / q
+                         st[C.ST_FEE_SPOT] += (sf[C.S_RESERVE] - r_old) * q
+ 
++            check_after_sale(sf,si,st,r,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,alive,hedge,t,tape,cursor)
++            if r[COVER]>0.:
++                nav=book(sf,pe,pb,ppe,ppb,q)[0]
+             # ------------ planned notional for this hour (bands + capacity + clip)
+             # The buffer rule (C4) must fund the notional the book will HOLD at
+             # the end of this hour, so the plan is computed before the margin
+@@ -268,6 +316,7 @@
+                         want_b = s_b_usd
+                 cap_e = params[C.PR_K_OI] * panel[t, C.P_OI_E]
+                 cap_b = params[C.PR_K_OI] * panel[t, C.P_OI_B]
++                r[RAW_E],r[RAW_B]=want_e,want_b
+                 if want_e > cap_e:
+                     want_e = cap_e
+                 if want_b > cap_b:
+@@ -285,6 +334,7 @@
+                     d_b = -clip
+                 plan_e = s_e_usd + d_e
+                 plan_b = s_b_usd + d_b
++                r[WANT_E],r[WANT_B],r[PLAN_E],r[PLAN_B]=want_e,want_b,plan_e,plan_b
+ 
+             # ------------ margin buffer maintenance (C4), alive & not halted
+             if alive and si[C.SI_HALTED] == 0:
+@@ -326,9 +376,11 @@
+                             si[C.SI_TOPUP] += 1
+                             r_old = sf[C.S_RESERVE]
+                             sf[C.S_RESERVE] = r_old - amt
++                            r[REQUEST]=amt
+                             if lat <= 0.0:
+                                 e_old = sf[C.S_VENUE_EQ]
+                                 sf[C.S_VENUE_EQ] = e_old + amt
++                                r[IMMEDIATE]=amt
+                                 st[C.ST_GAS] += (sf[C.S_RESERVE] - r_old) * q + (sf[C.S_VENUE_EQ] - e_old) * q
+                             else:
+                                 slot = -1
+@@ -341,8 +393,10 @@
+                                     sf[C.S_PEND0 + slot] = p_old + amt
+                                     si[C.SI_PENDH0 + slot] = t + int(lat)
+                                     st[C.ST_GAS] += (sf[C.S_RESERVE] - r_old) * q + (sf[C.S_PEND0 + slot] - p_old) * q
++                                    r[REQUEST_SLOT]=slot+1
+                                 else:  # ring full: refund (counts as failed attempt)
+                                     sf[C.S_RESERVE] = r_old
++                                    r[OVERFLOW]=amt
+                             r_old2 = sf[C.S_RESERVE]
+                             sf[C.S_RESERVE] = r_old2 - gas
+                             st[C.ST_GAS] += (sf[C.S_RESERVE] - r_old2) * q
+@@ -357,6 +411,7 @@
+                         r_old = sf[C.S_RESERVE]
+                         sf[C.S_RESERVE] = r_old - params[C.PR_GAS_LEG] * params[C.PR_ROUTE_LEGS] * cost_mult
+                         st[C.ST_GAS] += (sf[C.S_RESERVE] - r_old) * q
++                        r[WITHDRAWAL]=excess
+ 
+                     # SEAL-AMENDMENT-4: funding-shortfall deleverage — the
+                     # buffer invariant applies to the HELD book. If equity plus
+@@ -375,9 +430,8 @@
+                         if red > 1.0:
+                             si[C.SI_TRIM] += 1
+                             fr = red / s_cur
+-                            _paired_reduce(sf, st, fr, pe, pb, ppe, ppb,
+-                                           slip_e, slip_b, day, params,
+-                                           cost_mult, q)
++                            paired(sf,st,fr,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,r,hedge,t,tape,cursor,2)
++                            check_after_sale(sf,si,st,r,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,alive,hedge,t,tape,cursor)
+ 
+             # ------------ rebalance execution (C1, C2, C12) using the plan
+             # Decreases execute first (free funding), then increases, gated by
+@@ -398,6 +452,10 @@
+                             d_usd = clip
+                         elif d_usd < -clip:
+                             d_usd = -clip
++                        if (phase==0 and d_usd<0.) or (phase==1 and d_usd>0.):
++                            r[BEFORE_ORDINARY_E+a]=want-cur
++                            r[EXECUTION_D_USD_E+a]=d_usd
++                            r[ORDINARY_CLIP_E+a]=int(abs(want-cur)>clip)
+                         if phase == 0 and d_usd >= 0.0:
+                             continue
+                         if phase == 1 and d_usd <= 0.0:
+@@ -415,6 +473,8 @@
+                                 room = 1e18  # requirement saturated at the cap
+                             else:
+                                 room = sf[C.S_VENUE_EQ] / r_fund - s_now
++                            r[ROOM_E+a]=room
++                            r[ORDINARY_ROOM_E+a]=int(room<d_usd)
+                             if room < d_usd:
+                                 d_usd = room
+                             if d_usd < 1.0:
+@@ -426,6 +486,8 @@
+                             du = d_usd / pp
+                             n_spot = du * p
+                             spot_cost = params[C.PR_FEE_SPOT] * n_spot * cost_mult
++                            r[CASH_E+a]=sf[7]*q
++                            r[ORDINARY_CASH_E+a]=int(sf[7]*q<n_spot+spot_cost)
+                             if sf[C.S_RESERVE] * q < n_spot + spot_cost:
+                                 n_spot = sf[C.S_RESERVE] * q / (1.0 + params[C.PR_FEE_SPOT] * cost_mult)
+                                 du = n_spot / p
+@@ -433,6 +495,14 @@
+                                 if d_usd < 1.0:
+                                     continue
+                                 spot_cost = params[C.PR_FEE_SPOT] * n_spot * cost_mult
++                            trial=sf
++                            if screen:
++                                r[SCREEN_E+a]=du*pp
++                                du,n_spot,trial=screen_buy(sf,a,du,n_spot,d_usd,pe,pb,ppe,ppb,tab,day,params,cost_mult,q)
++                                r[REFUSED_E+a]=r[SCREEN_E+a]-du*pp
++                                if du<=0.:
++                                    continue
++                                spot_cost=params[17]*n_spot*cost_mult
+                             # spot leg: reserve -> holdings (+cost)
+                             u_old = sf[C.S_ETH_UNITS] if a == 0 else sf[C.S_BTC_UNITS]
+                             u_new = u_old + du
+@@ -458,6 +528,12 @@
+                             e_old = sf[C.S_VENUE_EQ]
+                             sf[C.S_VENUE_EQ] = e_old - sl
+                             st[C.ST_SLIP] += (sf[C.S_VENUE_EQ] - e_old) * q
++                            if screen:
++                                for j in range(C.NSF):
++                                    if sf[j]!=trial[j]:
++                                        raise ValueError('screen trial divergence')
++                            logfill(tape,cursor,t,1,a,du,du,n_spot,n_perp,spot_cost,fee,sl)
++                            r[BUY_E+a]+=n_perp
+                         else:
+                             # decrease: close shorts, sell matching spot to reserve
+                             du = (-d_usd) / pp
+@@ -469,6 +545,7 @@
+                             n_perp = du * pp
+                             fee = params[C.PR_FEE_PERP] * n_perp * cost_mult
+                             sl = _slip_frac(tab, day, n_perp) * n_perp * cost_mult
++                            sold=sale(sf,r,a,du,p,hedge,False)
+                             if a == 0:
+                                 sf[C.S_SHORT_E] -= du
+                             else:
+@@ -480,7 +557,7 @@
+                             sf[C.S_VENUE_EQ] = e_old - sl
+                             st[C.ST_SLIP] += (sf[C.S_VENUE_EQ] - e_old) * q
+                             # spot leg: sell du units
+-                            n_spot = du * p
++                            n_spot = sold * p
+                             cost = params[C.PR_FEE_SPOT] * n_spot * cost_mult
+                             u_old = sf[C.S_ETH_UNITS] if a == 0 else sf[C.S_BTC_UNITS]
+                             u_new = u_old - du
+@@ -494,61 +571,17 @@
+                             r_old = sf[C.S_RESERVE]
+                             sf[C.S_RESERVE] = r_old + (n_spot - cost) / q
+                             st[C.ST_FEE_SPOT] += (sf[C.S_RESERVE] - r_old) * q
+-
+-            # ------------ LB invariant enforcement (C5) — risk trade, no clip.
+-            # R1-B01: the reduction is ITERATED and re-verified on the
+-            # post-cost facing state (execution costs shrink NAV and thus the
+-            # cap, so a single pre-trade sizing leaves a residual breach).
+-            trimmed_here = 0
+-            for _lb_pass in range(8):
+-                pend = sf[C.S_PEND0] + sf[C.S_PEND1] + sf[C.S_PEND2] + sf[C.S_PEND3]
+-                nav = sf[C.S_ETH_UNITS] * pe + sf[C.S_BTC_UNITS] * pb \
+-                    + (sf[C.S_VENUE_EQ] + sf[C.S_RESERVE] + pend) * q
+-                s_e_usd = sf[C.S_SHORT_E] * ppe
+-                s_b_usd = sf[C.S_SHORT_B] * ppb
+-                s_usd = s_e_usd + s_b_usd
+-                nd = abs(sf[C.S_ETH_UNITS] * pe - s_e_usd) + abs(sf[C.S_BTC_UNITS] * pb - s_b_usd)
+-                lb = sf[C.S_VENUE_EQ] * q + nd + 0.5 * s_usd
+-                cap_lb = params[C.PR_LB_CAP] * nav
+-                if lb <= cap_lb + 0.001 or nav <= 0.0:
+-                    break
+-                need = lb - cap_lb
+-                if alive and s_usd > 1.0:
+-                    if trimmed_here == 0:
+-                        si[C.SI_TRIM] += 1
+-                        trimmed_here = 1
+-                    red = need / 0.5
+-                    if red > s_usd:
+-                        red = s_usd
+-                    fr = red / s_usd
+-                    _paired_reduce(sf, st, fr, pe, pb, ppe, ppb, slip_e, slip_b,
+-                                   day, params, cost_mult, q)
+-                else:
+-                    # shorts gone (dead venue): net delta breach -> sell spot down
+-                    sell = need
+-                    tot_spot = sf[C.S_ETH_UNITS] * pe + sf[C.S_BTC_UNITS] * pb
+-                    if sell > tot_spot:
+-                        sell = tot_spot
+-                    if tot_spot <= 0.0 or sell <= 0.0:
+-                        break
+-                    if trimmed_here == 0:
+-                        si[C.SI_TRIM] += 1
+-                        trimmed_here = 1
+-                    fr = sell / tot_spot
+-                    due = sf[C.S_ETH_UNITS] * fr
+-                    dub = sf[C.S_BTC_UNITS] * fr
+-                    sn = due * pe + dub * pb
+-                    cost = params[C.PR_FEE_SPOT] * sn * cost_mult
+-                    u_old = sf[C.S_ETH_UNITS]
+-                    sf[C.S_ETH_UNITS] = u_old - due
+-                    st[C.ST_FEE_SPOT] += sf[C.S_ETH_UNITS] * pe - u_old * pe
+-                    u_old = sf[C.S_BTC_UNITS]
+-                    sf[C.S_BTC_UNITS] = u_old - dub
+-                    st[C.ST_FEE_SPOT] += sf[C.S_BTC_UNITS] * pb - u_old * pb
+-                    r_old = sf[C.S_RESERVE]
+-                    sf[C.S_RESERVE] = r_old + (sn - cost) / q
+-                    st[C.ST_FEE_SPOT] += (sf[C.S_RESERVE] - r_old) * q
+-
++                            logfill(tape,cursor,t,1,a,-min(du,u_old),-du,n_spot,n_perp,cost,fee,sl)
++                            r[SELL_E+a]+=n_perp
++                            check_after_sale(sf,si,st,r,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,alive,hedge,t,tape,cursor)
++
++            enforce(sf,si,st,r,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,alive,hedge,t,tape,cursor)
++            if hedge and r[PENDING_ETH]>0. and alive and si[0]==0 and t%24!=0:
++                attempt(t,sf,r,st,pe,pb,ppe,ppb,slip_e,day,params,cost_mult,q,panel[t,8],tape,cursor)
++                if r[FILLED]>0.:
++                    npass=r[PASSES]
++                    enforce(sf,si,st,r,pe,pb,ppe,ppb,slip_e,slip_b,day,params,cost_mult,q,alive,hedge,t,tape,cursor)
++                    r[POST_CUT]=r[PASSES]-npass
+         # ---------------- ledger NAV update (Neumaier over this hour's streams)
+         hour_sum = 0.0
+         hc = 0.0
+@@ -577,5 +610,12 @@
+                 out_state_f[t, k] = sf[k]
+             for k in range(C.NSI):
+                 out_state_i[t, k] = si[k]
++        r[RAW_BACKING_USD]=backing(sf,r,pe)
++        if r[RAW_BACKING_USD]>1e-8:
++            cancel(r,7)
++        if hedge and t%24==0:
++            signal(t,sf,si,r,stale,transition)
++        labels[0],labels[1],labels[2]=r[W],r[H],r[PENDING_ETH]
++        r[COMPLETE]=1.
+ 
+     return 0

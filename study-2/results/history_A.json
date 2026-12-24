@@ -1,0 +1,1438 @@
+{
+  "arm": "A",
+  "capital_usd": 2000000.0,
+  "comparators": {
+    "aave": {
+      "benchmark_growth": 0.04866178185500251,
+      "first_index": 0,
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2023-06-23T00:00:00Z",
+      "strategy_edge_bp": 254.38425181329848,
+      "strategy_growth": 0.07410020703633236,
+      "strategy_opening_usd": 2000000.0
+    },
+    "composite_50steth_50zero": {
+      "benchmark_growth": 0.014644019253556281,
+      "first_index": 0,
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2023-06-23T00:00:00Z",
+      "strategy_edge_bp": 594.5618778277608,
+      "strategy_growth": 0.07410020703633236,
+      "strategy_opening_usd": 2000000.0
+    },
+    "sdai": {
+      "benchmark_growth": 0.04271883500875624,
+      "first_index": 0,
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2023-06-23T00:00:00Z",
+      "strategy_edge_bp": 313.8137202757611,
+      "strategy_growth": 0.07410020703633236,
+      "strategy_opening_usd": 2000000.0
+    },
+    "steth": {
+      "benchmark_growth": 0.02950245956641475,
+      "first_index": 0,
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2023-06-23T00:00:00Z",
+      "strategy_edge_bp": 445.97747469917607,
+      "strategy_growth": 0.07410020703633236,
+      "strategy_opening_usd": 2000000.0
+    },
+    "susde": {
+      "benchmark_growth": 0.0888802393729809,
+      "first_index": 5736,
+      "labels": 24768,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2024-02-17T00:00:00Z",
+      "strategy_edge_bp": -123.29289260838038,
+      "strategy_growth": 0.07655095011214286,
+      "strategy_opening_usd": 2082377.3730515006
+    },
+    "tbill": {
+      "benchmark_growth": 0.04617304888005746,
+      "first_index": 0,
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "start": "2023-06-23T00:00:00Z",
+      "strategy_edge_bp": 279.27158156274896,
+      "strategy_growth": 0.07410020703633236,
+      "strategy_opening_usd": 2000000.0
+    }
+  },
+  "conventions": [
+    "Growth and contributions are fractions except where labeled. Calendar years 2023 and 2026 are partial.",
+    "Regimes compound disjoint hourly growth including entry costs. The trailing 720-hour normalized basket is classified at strict \u00b115%, then by the sign of up to 168 trailing hourly funding observations.",
+    "The all-reserve trajectory compounds 30,504 credits, including entry. The strategy has 30,503 accrual intervals. Comparators use log compounding over their matched labels and exclude token price moves.",
+    "Both forms of USDC switch at par on 29 June 2023 UTC. Staking is modeled unit growth at par. Actual yield, liquidity and trading access remain uncertain."
+  ],
+  "historical_insolvency": false,
+  "periods": {
+    "2023": {
+      "active_hours": 4608,
+      "disjoint": false,
+      "ending_usd": 2058872.3768839454,
+      "first": "2023-06-23T00:00:00Z",
+      "labels": 4608,
+      "last": "2023-12-31T23:00:00Z",
+      "opening_usd": 2000000.0,
+      "reserve_annualized": 0.051225193606346586,
+      "reserve_cumulative": 0.02662672246133968,
+      "reserve_ending_usd": 2053253.4449226793,
+      "reserve_opening_usd": 2000000.0,
+      "short_to_nav_mean": 0.026893315699871467,
+      "strategy_annualized": 0.05670081827000595,
+      "strategy_cumulative": 0.02943618844197271,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.047594325896512545,
+          "per_initial_dollar": 0.025330037834674936,
+          "usd": 50660.07566934987
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.010418742978176965,
+          "per_initial_dollar": 0.005544928914442594,
+          "usd": 11089.857828885188
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.00042558621056704854,
+          "per_initial_dollar": -0.00022650000000040303,
+          "usd": -453.00000000080604
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.000809824271763669,
+          "per_initial_dollar": -0.0004309942216182304,
+          "usd": -861.9884432364609
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.0224020419326607,
+          "per_initial_dollar": -0.01192252561706834,
+          "usd": -23845.05123413668
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 0.022298764424385987,
+          "per_initial_dollar": 0.01186756059460416,
+          "usd": 23735.12118920832
+        },
+        "slippage": {
+          "annual_on_mean_nav": -0.00012779625038996983,
+          "per_initial_dollar": -6.801407093244961e-05,
+          "usd": -136.02814186489923
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0017984267498231308,
+          "per_initial_dollar": -0.0009571354727234269,
+          "usd": -1914.2709454468538
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.0005614928557953685,
+          "per_initial_dollar": 0.0002988304805938751,
+          "usd": 597.6609611877502
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "2024": {
+      "active_hours": 8784,
+      "disjoint": false,
+      "ending_usd": 2344181.775526179,
+      "first": "2024-01-01T00:00:00Z",
+      "labels": 8784,
+      "last": "2024-12-31T23:00:00Z",
+      "opening_usd": 2058872.3768839454,
+      "reserve_annualized": 0.07689218050875213,
+      "reserve_cumulative": 0.07711076542871842,
+      "reserve_ending_usd": 2211581.3896798203,
+      "reserve_opening_usd": 2053253.4449226793,
+      "short_to_nav_mean": 0.42577609839826847,
+      "strategy_annualized": 0.13817191310950028,
+      "strategy_cumulative": 0.1385755629370493,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.031452092188254344,
+          "per_initial_dollar": 0.034740094536990625,
+          "usd": 69480.18907398125
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.0964474613512298,
+          "per_initial_dollar": 0.10653008089699477,
+          "usd": 213060.16179398954
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0011916725298108826,
+          "per_initial_dollar": -0.001316249999999207,
+          "usd": -2632.499999998414
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.001598106435778325,
+          "per_initial_dollar": -0.001765172514655329,
+          "usd": -3530.345029310658
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.28201005445420096,
+          "per_initial_dollar": -0.31149139120797464,
+          "usd": -622982.7824159493
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 0.28283279906594366,
+          "per_initial_dollar": 0.3124001455579448,
+          "usd": 624800.2911158897
+        },
+        "slippage": {
+          "annual_on_mean_nav": -0.00011595209274530456,
+          "per_initial_dollar": -0.00012807372684854636,
+          "usd": -256.1474536970927
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0035494248102780203,
+          "per_initial_dollar": -0.003920481751196414,
+          "usd": -7840.963502392828
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.006885895840469006,
+          "per_initial_dollar": 0.007605747529860615,
+          "usd": 15211.49505972123
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "2025": {
+      "active_hours": 8760,
+      "disjoint": false,
+      "ending_usd": 2492413.5844077994,
+      "first": "2025-01-01T00:00:00Z",
+      "labels": 8760,
+      "last": "2025-12-31T23:00:00Z",
+      "opening_usd": 2344181.775526179,
+      "reserve_annualized": 0.039381071266427536,
+      "reserve_cumulative": 0.039381071266427536,
+      "reserve_ending_usd": 2298675.833998306,
+      "reserve_opening_usd": 2211581.3896798203,
+      "short_to_nav_mean": 0.4447781936353931,
+      "strategy_annualized": 0.06323392256914384,
+      "strategy_cumulative": 0.06323392256914384,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.015215080320523402,
+          "per_initial_dollar": 0.018413209410507756,
+          "usd": 36826.41882101551
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.04313202912093536,
+          "per_initial_dollar": 0.05219815260735876,
+          "usd": 104396.30521471752
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.001088254651071406,
+          "per_initial_dollar": -0.0013170000000004949,
+          "usd": -2634.0000000009895
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0005515862980620638,
+          "per_initial_dollar": -0.0006675268089438614,
+          "usd": -1335.0536178877228
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.048462491809792514,
+          "per_initial_dollar": -0.058649050248196756,
+          "usd": -117298.10049639351
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 0.04764203450222298,
+          "per_initial_dollar": 0.05765613717127521,
+          "usd": 115312.27434255043
+        },
+        "slippage": {
+          "annual_on_mean_nav": -1.6190374417390778e-05,
+          "per_initial_dollar": -1.9593505147640826e-05,
+          "usd": -39.18701029528165
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0012257300850738195,
+          "per_initial_dollar": -0.001483372040223796,
+          "usd": -2966.744080447592
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.006598068823744782,
+          "per_initial_dollar": 0.007984947854181024,
+          "usd": 15969.895708362048
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "2026": {
+      "active_hours": 8352,
+      "disjoint": false,
+      "ending_usd": 2565275.0906765047,
+      "first": "2026-01-01T00:00:00Z",
+      "labels": 8352,
+      "last": "2026-12-14T23:00:00Z",
+      "opening_usd": 2492413.5844077994,
+      "reserve_annualized": 0.02793618658386232,
+      "reserve_cumulative": 0.02661788769713258,
+      "reserve_ending_usd": 2359861.7291997857,
+      "reserve_opening_usd": 2298675.833998306,
+      "short_to_nav_mean": 0.44602880166834596,
+      "strategy_annualized": 0.03068307020503913,
+      "strategy_cumulative": 0.02923331293189735,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.010797414623490932,
+          "per_initial_dollar": 0.012996350848973496,
+          "usd": 25992.70169794699
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.025737436918965764,
+          "per_initial_dollar": 0.03097896781924792,
+          "usd": 61957.93563849584
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0008816902838597881,
+          "per_initial_dollar": -0.0010612499999993598,
+          "usd": -2122.4999999987194
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.000571913771141944,
+          "per_initial_dollar": -0.0006883862743354693,
+          "usd": -1376.7725486709387
+        },
+        "price_perp": {
+          "annual_on_mean_nav": 0.26041643912851337,
+          "per_initial_dollar": 0.3134512777152455,
+          "usd": 626902.555430491
+        },
+        "price_spot": {
+          "annual_on_mean_nav": -0.2697393795717376,
+          "per_initial_dollar": -0.32467287188100263,
+          "usd": -649345.7437620052
+        },
+        "slippage": {
+          "annual_on_mean_nav": -1.9774865237332456e-05,
+          "per_initial_dollar": -2.3802094814105657e-05,
+          "usd": -47.604189628211316
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0012713592705161875,
+          "per_initial_dollar": -0.0015302766181429907,
+          "usd": -3060.5532362859813
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.005799626688481655,
+          "per_initial_dollar": 0.006980743619180255,
+          "usd": 13961.48723836051
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "chop_neg_funding": {
+      "active_hours": 1220,
+      "disjoint": true,
+      "ending_usd": null,
+      "first": "2023-08-18T12:00:00Z",
+      "labels": 1220,
+      "last": "2026-04-26T05:00:00Z",
+      "opening_usd": null,
+      "reserve_annualized": 0.03242411801550995,
+      "reserve_cumulative": 0.004453913364538745,
+      "reserve_ending_usd": null,
+      "reserve_opening_usd": null,
+      "short_to_nav_mean": 0.2313100590336262,
+      "strategy_annualized": 0.03824609943834416,
+      "strategy_cumulative": 0.005240862800858935,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.021146241566429733,
+          "per_initial_dollar": 0.003306503775046265,
+          "usd": 6613.00755009253
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.0004728589937792745,
+          "per_initial_dollar": 7.393796401521616e-05,
+          "usd": 147.8759280304323
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0008777614823527501,
+          "per_initial_dollar": -0.00013724999999986255,
+          "usd": -274.4999999997251
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.00017686056976566624,
+          "per_initial_dollar": -2.76545664036762e-05,
+          "usd": -55.3091328073524
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -1.1315113785784725,
+          "per_initial_dollar": -0.17692726308002737,
+          "usd": -353854.5261600547
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 1.1461155159019456,
+          "per_initial_dollar": 0.1792108194765464,
+          "usd": 358421.6389530928
+        },
+        "slippage": {
+          "annual_on_mean_nav": -2.593262215627685e-05,
+          "per_initial_dollar": -4.054919773199913e-06,
+          "usd": -8.109839546399826
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0003931763457810178,
+          "per_initial_dollar": -6.147849335305432e-05,
+          "usd": -122.95698670610864
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.0035901015383581047,
+          "per_initial_dollar": 0.0005613614245391734,
+          "usd": 1122.7228490783468
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "chop_pos_funding": {
+      "active_hours": 20037,
+      "disjoint": true,
+      "ending_usd": null,
+      "first": "2023-06-23T00:00:00Z",
+      "labels": 20037,
+      "last": "2026-11-12T14:00:00Z",
+      "opening_usd": null,
+      "reserve_annualized": 0.046167839056641756,
+      "reserve_cumulative": 0.10875289282043475,
+      "reserve_ending_usd": null,
+      "reserve_opening_usd": null,
+      "short_to_nav_mean": 0.3758417869662509,
+      "strategy_annualized": 0.06321832721566494,
+      "strategy_cumulative": 0.150520351321883,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.02165768361783612,
+          "per_initial_dollar": 0.057533011283769274,
+          "usd": 115066.02256753854
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.040110614088399006,
+          "per_initial_dollar": 0.10655268835150443,
+          "usd": 213105.37670300886
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0008732449501851255,
+          "per_initial_dollar": -0.002319750000000925,
+          "usd": -4639.50000000185
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0007544708742819882,
+          "per_initial_dollar": -0.00200423009631525,
+          "usd": -4008.4601926305004
+        },
+        "price_perp": {
+          "annual_on_mean_nav": 0.009387833948677071,
+          "per_initial_dollar": 0.02493850986236515,
+          "usd": 49877.0197247303
+        },
+        "price_spot": {
+          "annual_on_mean_nav": -0.013118208610502056,
+          "per_initial_dollar": -0.03484814245736319,
+          "usd": -69696.28491472638
+        },
+        "slippage": {
+          "annual_on_mean_nav": -6.023023993746056e-05,
+          "per_initial_dollar": -0.00015999989357551943,
+          "usd": -319.99978715103884
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0016763354704651488,
+          "per_initial_dollar": -0.0044531367822839285,
+          "usd": -8906.273564567857
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.0056263573068427355,
+          "per_initial_dollar": 0.014946255755371623,
+          "usd": 29892.511510743247
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "crash": {
+      "active_hours": 3751,
+      "disjoint": true,
+      "ending_usd": null,
+      "first": "2023-09-11T15:00:00Z",
+      "labels": 3751,
+      "last": "2026-12-14T23:00:00Z",
+      "opening_usd": null,
+      "reserve_annualized": 0.033530015498018595,
+      "reserve_cumulative": 0.014222162615917522,
+      "reserve_ending_usd": null,
+      "reserve_opening_usd": null,
+      "short_to_nav_mean": 0.44151799354308446,
+      "strategy_annualized": 0.00602294036757532,
+      "strategy_cumulative": 0.0025745740622030895,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.013091213896151933,
+          "per_initial_dollar": 0.006882206837007892,
+          "usd": 13764.413674015785
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.020783426678002717,
+          "per_initial_dollar": 0.01092609457873474,
+          "usd": 21852.18915746948
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0012197745737236234,
+          "per_initial_dollar": -0.0006412499999986007,
+          "usd": -1282.4999999972015
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0009730751837233417,
+          "per_initial_dollar": -0.0005115571967174105,
+          "usd": -1023.1143934348211
+        },
+        "price_perp": {
+          "annual_on_mean_nav": 1.5070138392911518,
+          "per_initial_dollar": 0.7922550980000204,
+          "usd": 1584510.1960000407
+        },
+        "price_spot": {
+          "annual_on_mean_nav": -1.5373709105247102,
+          "per_initial_dollar": -0.8082141713794985,
+          "usd": -1616428.3427589969
+        },
+        "slippage": {
+          "annual_on_mean_nav": -3.620474961792086e-05,
+          "per_initial_dollar": -1.9033267451680332e-05,
+          "usd": -38.06653490336066
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0021631597330010093,
+          "per_initial_dollar": -0.0011371987977658613,
+          "usd": -2274.3975955317223
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.006054414013054485,
+          "per_initial_dollar": 0.003182877450880845,
+          "usd": 6365.75490176169
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "extension": {
+      "active_hours": 2121,
+      "disjoint": false,
+      "ending_usd": 2565275.0906765047,
+      "first": "2026-09-17T15:00:00Z",
+      "labels": 2121,
+      "last": "2026-12-14T23:00:00Z",
+      "opening_usd": 2553133.058600952,
+      "reserve_annualized": 0.03557808671290186,
+      "reserve_cumulative": 0.008500509697865422,
+      "reserve_ending_usd": 2359861.7291997857,
+      "reserve_opening_usd": 2339970.784850443,
+      "short_to_nav_mean": 0.4369652628888669,
+      "strategy_annualized": 0.01978849253033621,
+      "strategy_cumulative": 0.00475573806647045,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.0139755115248483,
+          "per_initial_dollar": 0.004338565660776337,
+          "usd": 8677.131321552675
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.03256438810539632,
+          "per_initial_dollar": 0.0101093069650486,
+          "usd": 20218.6139300972
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0007706789279574136,
+          "per_initial_dollar": -0.00023925,
+          "usd": -478.5
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0006741950254381796,
+          "per_initial_dollar": -0.0002092974830174644,
+          "usd": -418.5949660349288
+        },
+        "price_perp": {
+          "annual_on_mean_nav": 0.9342996364305179,
+          "per_initial_dollar": 0.29004450479584587,
+          "usd": 580089.0095916918
+        },
+        "price_spot": {
+          "annual_on_mean_nav": -0.9642974677375584,
+          "per_initial_dollar": -0.2993570484243983,
+          "usd": -598714.0968487966
+        },
+        "slippage": {
+          "annual_on_mean_nav": -2.3275383662567848e-05,
+          "per_initial_dollar": -7.225623199570691e-06,
+          "usd": -14.451246399141382
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0014987291385283106,
+          "per_initial_dollar": -0.00046526631699045536,
+          "usd": -930.5326339809108
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.005980940274036475,
+          "per_initial_dollar": 0.0018567264637113549,
+          "usd": 3713.4529274227098
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "full": {
+      "active_hours": 30504,
+      "disjoint": false,
+      "ending_usd": 2565275.0906765047,
+      "first": "2023-06-23T00:00:00Z",
+      "labels": 30504,
+      "last": "2026-12-14T23:00:00Z",
+      "opening_usd": 2000000.0,
+      "reserve_annualized": 0.048661781855005026,
+      "reserve_cumulative": 0.17993086459989294,
+      "reserve_ending_usd": 2359861.7291997857,
+      "reserve_opening_usd": 2000000.0,
+      "short_to_nav_mean": 0.37652213397769035,
+      "strategy_annualized": 0.07410020703633236,
+      "strategy_cumulative": 0.28263754533825236,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.022584256248614855,
+          "per_initial_dollar": 0.09147969263114682,
+          "usd": 182959.38526229362
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.0482033117466174,
+          "per_initial_dollar": 0.19525213023804405,
+          "usd": 390504.2604760881
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.000968005753012953,
+          "per_initial_dollar": -0.003920999999999464,
+          "usd": -7841.999999998929
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0008769277481481457,
+          "per_initial_dollar": -0.00355207981955289,
+          "usd": -7104.15963910578
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.016938666162327223,
+          "per_initial_dollar": -0.06861168935799418,
+          "usd": -137223.37871598837
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 0.014133963203835536,
+          "per_initial_dollar": 0.05725097144282158,
+          "usd": 114501.94288564316
+        },
+        "slippage": {
+          "annual_on_mean_nav": -5.912300606123326e-05,
+          "per_initial_dollar": -0.00023948339774274247,
+          "usd": -478.9667954854849
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0019481741322645587,
+          "per_initial_dollar": -0.007891265882286627,
+          "usd": -15782.531764573254
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.005646149562176299,
+          "per_initial_dollar": 0.02287026948381577,
+          "usd": 45740.53896763154
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "overlap": {
+      "active_hours": 28383,
+      "disjoint": false,
+      "ending_usd": 2553133.058600952,
+      "first": "2023-06-23T00:00:00Z",
+      "labels": 28383,
+      "last": "2026-09-17T14:00:00Z",
+      "opening_usd": 2000000.0,
+      "reserve_annualized": 0.04964611016393938,
+      "reserve_cumulative": 0.16998539242522148,
+      "reserve_ending_usd": 2339970.784850443,
+      "reserve_opening_usd": 2000000.0,
+      "short_to_nav_mean": 0.37200535011338404,
+      "strategy_annualized": 0.07827309541836236,
+      "strategy_cumulative": 0.276566529300476,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.02329879974043542,
+          "per_initial_dollar": 0.08714112697037048,
+          "usd": 174282.25394074095
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.04950137452643973,
+          "per_initial_dollar": 0.18514282327299544,
+          "usd": 370285.6465459909
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0009843842847419505,
+          "per_initial_dollar": -0.003681749999999464,
+          "usd": -7363.499999998929
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.0008937549804845332,
+          "per_initial_dollar": -0.0033427823365354257,
+          "usd": -6685.564673070851
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.09589339883219918,
+          "per_initial_dollar": -0.3586561941538401,
+          "usd": -717312.3883076801
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 0.09534578137306648,
+          "per_initial_dollar": 0.35660801986721985,
+          "usd": 713216.0397344397
+        },
+        "slippage": {
+          "annual_on_mean_nav": -6.20984323404551e-05,
+          "per_initial_dollar": -0.00023225777454317177,
+          "usd": -464.5155490863435
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.001985478989768227,
+          "per_initial_dollar": -0.007425999565296172,
+          "usd": -14851.999130592343
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.005618361245533428,
+          "per_initial_dollar": 0.021013543020104414,
+          "usd": 42027.08604020883
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    },
+    "rally": {
+      "active_hours": 5496,
+      "disjoint": true,
+      "ending_usd": null,
+      "first": "2023-07-13T16:00:00Z",
+      "labels": 5496,
+      "last": "2026-09-19T08:00:00Z",
+      "opening_usd": null,
+      "reserve_annualized": 0.07205727876416528,
+      "reserve_cumulative": 0.04462083600755919,
+      "reserve_ending_usd": null,
+      "reserve_opening_usd": null,
+      "short_to_nav_mean": 0.3668771877022496,
+      "strategy_annualized": 0.17448805339175658,
+      "strategy_cumulative": 0.10617241095804116,
+      "stream_contributions": {
+        "aave_reserve": {
+          "annual_on_mean_nav": 0.03336563665201275,
+          "per_initial_dollar": 0.023757970735323382,
+          "usd": 47515.941470646765
+        },
+        "depeg": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        },
+        "funding": {
+          "annual_on_mean_nav": 0.10912086259902544,
+          "per_initial_dollar": 0.07769940934378965,
+          "usd": 155398.8186875793
+        },
+        "gas": {
+          "annual_on_mean_nav": -0.0011554681105247339,
+          "per_initial_dollar": -0.0008227500000000761,
+          "usd": -1645.5000000001523
+        },
+        "perp_fees": {
+          "annual_on_mean_nav": -0.001416528712220344,
+          "per_initial_dollar": -0.001008637960116553,
+          "usd": -2017.2759202331063
+        },
+        "price_perp": {
+          "annual_on_mean_nav": -0.9955465970228683,
+          "per_initial_dollar": -0.7088780341403523,
+          "usd": -1417756.0682807046
+        },
+        "price_spot": {
+          "annual_on_mean_nav": 1.0127145592904283,
+          "per_initial_dollar": 0.7211024658031369,
+          "usd": 1442204.9316062736
+        },
+        "slippage": {
+          "annual_on_mean_nav": -7.92014467454346e-05,
+          "per_initial_dollar": -5.639531694234279e-05,
+          "usd": -112.79063388468558
+        },
+        "spot_fees": {
+          "annual_on_mean_nav": -0.0031450807052226114,
+          "per_initial_dollar": -0.0022394518088837832,
+          "usd": -4478.903617767566
+        },
+        "steth_floor": {
+          "annual_on_mean_nav": 0.005870065696556839,
+          "per_initial_dollar": 0.004179774853024127,
+          "usd": 8359.549706048254
+        },
+        "venue_event": {
+          "annual_on_mean_nav": 0.0,
+          "per_initial_dollar": 0.0,
+          "usd": 0.0
+        }
+      }
+    }
+  },
+  "reserve_requests": {
+    "comparison": "One outgoing margin request at a time, at modeled parity. A prior pool value cannot establish realizable yield, available cash, withdrawal capacity or settlement.",
+    "full_and_subsets": {
+      "bridged": {
+        "above_snapshot": 0,
+        "hours_below_2m": 0,
+        "labels": 144,
+        "minimum_snapshot_usd": 6902152.0,
+        "requested_usdc": 2542.2442780951624,
+        "requests": 8,
+        "venue_withdrawals": 3,
+        "withdrawn_usdc": 556.5543675316608
+      },
+      "extension": {
+        "above_snapshot": 2,
+        "hours_below_2m": 51,
+        "labels": 2121,
+        "minimum_snapshot_usd": 22797.0,
+        "requested_usdc": 2322935.0751736285,
+        "requests": 222,
+        "venue_withdrawals": 97,
+        "withdrawn_usdc": 2933322.5752131627
+      },
+      "full": {
+        "above_snapshot": 2,
+        "hours_below_2m": 3051,
+        "labels": 30504,
+        "minimum_snapshot_usd": 4751.0,
+        "requested_usdc": 27576453.479931887,
+        "requests": 4141,
+        "venue_withdrawals": 1087,
+        "withdrawn_usdc": 27450019.733246587
+      },
+      "native": {
+        "above_snapshot": 2,
+        "hours_below_2m": 3051,
+        "labels": 30360,
+        "minimum_snapshot_usd": 4751.0,
+        "requested_usdc": 27573911.23565379,
+        "requests": 4133,
+        "venue_withdrawals": 1084,
+        "withdrawn_usdc": 27449463.178879056
+      }
+    }
+  },
+  "sources": {
+    "D10": {
+      "individual_block_gaps": 900,
+      "inherited_credits": 176,
+      "limits": [
+        "Each modeled redemption and transfer adds a five-second submission assumption to a block-gap proxy.",
+        "Composition assumes independent empirical legs. The discrete bound uses inverse empirical CDFs with a third of the tail budget per leg.",
+        "Matched bridge records can miss slow deposits, unsuccessful attempts and withdrawal delays. Same-hour credit remains an assumption.",
+        "The inherited 30 July 2025 noon anchor is 22 hours after the official floored start. Scheduled notices do not establish a disruption."
+      ],
+      "october_credits": 6,
+      "p_seconds": {
+        "50": {
+          "conditional_credit": 8.403500000000001,
+          "discrete_dependence_bound": 24.61,
+          "independent_composition": 18.964,
+          "redemption_proxy": 5.0,
+          "transfer_proxy": 5.0,
+          "v1_interpolated_sum": 24.571833333333338
+        },
+        "95": {
+          "conditional_credit": 19.99844999999999,
+          "discrete_dependence_bound": 38.594,
+          "independent_composition": 30.957,
+          "redemption_proxy": 6.0,
+          "transfer_proxy": 6.0,
+          "v1_interpolated_sum": 38.56808333333331
+        },
+        "99": {
+          "conditional_credit": 26.963689999999996,
+          "discrete_dependence_bound": 42.041,
+          "independent_composition": 37.815,
+          "redemption_proxy": 6.0,
+          "transfer_proxy": 6.0,
+          "v1_interpolated_sum": 40.697980000000015
+        }
+      },
+      "registered_events": [
+        {
+          "candidate": "arb_seq_outage_20231215",
+          "cases": "2",
+          "end_of_anchor": "2023-12-15T15:00:00Z",
+          "first_simulated_hour": "2023-12-15T16:00:00Z",
+          "group": "inherited",
+          "hours_after_anchor": "26288",
+          "notice_or_incident_time": "2023-12-15T15:29:00Z",
+          "reason": "Original event and V1 anchor, no new timing claim."
+        },
+        {
+          "candidate": "hl_api_outage_20250730",
+          "cases": "2",
+          "end_of_anchor": "2025-07-30T12:00:00Z",
+          "first_simulated_hour": "2025-07-30T13:00:00Z",
+          "group": "inherited",
+          "hours_after_anchor": "12059",
+          "notice_or_incident_time": "2025-07-30T12:00:00Z",
+          "reason": "Original event and V1 anchor, no new timing claim."
+        },
+        {
+          "candidate": "hl_popcat_bridge_pause_20251112",
+          "cases": "2",
+          "end_of_anchor": "2025-11-12T16:00:00Z",
+          "first_simulated_hour": "2025-11-12T17:00:00Z",
+          "group": "inherited",
+          "hours_after_anchor": "9535",
+          "notice_or_incident_time": "2025-11-12T16:22:00Z",
+          "reason": "Original event and V1 anchor, no new timing claim."
+        },
+        {
+          "candidate": "upgrade_z9j3chl7r6bl",
+          "cases": "2",
+          "end_of_anchor": "2026-09-19T08:00:00Z",
+          "first_simulated_hour": "2026-09-19T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "2079",
+          "notice_or_incident_time": "2026-09-19T08:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_bdshdvmp09nz",
+          "cases": "2",
+          "end_of_anchor": "2026-09-26T08:00:00Z",
+          "first_simulated_hour": "2026-09-26T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "1911",
+          "notice_or_incident_time": "2026-09-26T08:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_pfwvxl29cjpl",
+          "cases": "2",
+          "end_of_anchor": "2026-10-03T09:00:00Z",
+          "first_simulated_hour": "2026-10-03T10:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "1742",
+          "notice_or_incident_time": "2026-10-03T09:00:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_v5h84ft5nrtr",
+          "cases": "2",
+          "end_of_anchor": "2026-10-10T08:00:00Z",
+          "first_simulated_hour": "2026-10-10T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "1575",
+          "notice_or_incident_time": "2026-10-10T08:15:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_1g6btx6f71d0",
+          "cases": "2",
+          "end_of_anchor": "2026-10-25T09:00:00Z",
+          "first_simulated_hour": "2026-10-25T10:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "1214",
+          "notice_or_incident_time": "2026-10-25T09:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_g9l72srzcfw6",
+          "cases": "2",
+          "end_of_anchor": "2026-10-31T09:00:00Z",
+          "first_simulated_hour": "2026-10-31T10:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "1070",
+          "notice_or_incident_time": "2026-10-31T09:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_dqc3w5bt6xb7",
+          "cases": "2",
+          "end_of_anchor": "2026-11-07T08:00:00Z",
+          "first_simulated_hour": "2026-11-07T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "903",
+          "notice_or_incident_time": "2026-11-07T08:15:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_nmzdd6k37yz1",
+          "cases": "2",
+          "end_of_anchor": "2026-11-12T10:00:00Z",
+          "first_simulated_hour": "2026-11-12T11:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "781",
+          "notice_or_incident_time": "2026-11-12T10:45:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_92n7fb7953kq",
+          "cases": "2",
+          "end_of_anchor": "2026-11-14T08:00:00Z",
+          "first_simulated_hour": "2026-11-14T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "735",
+          "notice_or_incident_time": "2026-11-14T08:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "arbitrum_one_20261118",
+          "cases": "2",
+          "end_of_anchor": "2026-11-18T13:00:00Z",
+          "first_simulated_hour": "2026-11-18T14:00:00Z",
+          "group": "degradation",
+          "hours_after_anchor": "634",
+          "notice_or_incident_time": "2026-11-18T13:50:00Z",
+          "reason": "Arbitrum One feed and sequencer degradation. Inclusion may be affected. No claim of a halt or credit failure."
+        },
+        {
+          "candidate": "upgrade_9k4f38mz5mvp",
+          "cases": "2",
+          "end_of_anchor": "2026-11-21T09:00:00Z",
+          "first_simulated_hour": "2026-11-21T10:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "566",
+          "notice_or_incident_time": "2026-11-21T09:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_lfx7sn4hkl2k",
+          "cases": "2",
+          "end_of_anchor": "2026-11-28T08:00:00Z",
+          "first_simulated_hour": "2026-11-28T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "399",
+          "notice_or_incident_time": "2026-11-28T08:00:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_vhxhq0jcyvsr",
+          "cases": "2",
+          "end_of_anchor": "2026-12-05T08:00:00Z",
+          "first_simulated_hour": "2026-12-05T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "231",
+          "notice_or_incident_time": "2026-12-05T08:30:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        },
+        {
+          "candidate": "upgrade_px4kqhg41zh8",
+          "cases": "0",
+          "end_of_anchor": "2026-12-12T08:00:00Z",
+          "first_simulated_hour": "2026-12-12T09:00:00Z",
+          "group": "announced upgrade",
+          "hours_after_anchor": "63",
+          "notice_or_incident_time": "2026-12-12T08:00:00.000Z",
+          "reason": "Scheduled Hyperliquid L1 work could affect ledger entry. Conditional stress only. Announced downtime is not a measured interruption."
+        }
+      ],
+      "windows": [
+        "2023-07-15",
+        "2023-10-15",
+        "2024-01-15",
+        "2024-04-15",
+        "2024-07-15",
+        "2024-10-15",
+        "2025-01-15",
+        "2025-04-15",
+        "2025-07-15",
+        "2025-10-15",
+        "2026-01-15",
+        "2026-04-15",
+        "2026-07-15",
+        "2026-09-15",
+        "2026-10-15"
+      ]
+    },
+    "D11": {
+      "assumptions": {
+        "gas_usd_per_route_leg": 0.5,
+        "liquidation_penalty_frac": 0.01,
+        "perp_taker_fee_bps": 4.5,
+        "route_legs_per_topup": 3,
+        "slippage": "dated daily depth curves, piecewise-linear nodes usd [0,1000,3000,10000,30000,100000], linear extrapolation beyond last node",
+        "spot_cost_bps": 10.0
+      },
+      "eth_size_decimals": 4,
+      "limits": "The modeled 2% maintenance rate, fees, historical execution and $10 incremental hedge minimum cannot be inferred from a single venue snapshot."
+    },
+    "D1_D2": {
+      "clock": "Floor settlements to hours. Use the preceding Coinbase candle close. Missing funding is zero and the premium carries. Subhour availability is uncertain.",
+      "funding": {
+        "BTC": {
+          "first_payment_ms": 1687478400068,
+          "last_payment_ms": 1797289200046,
+          "last_spot_open_s": 1797285600,
+          "max_jitter_ms": 887645,
+          "min_jitter_ms": 0,
+          "missing_utc": [
+            "2023-07-02T20:00:00Z",
+            "2023-08-23T20:00:00Z",
+            "2024-08-15T13:00:00Z"
+          ],
+          "over_minute": 4,
+          "payment_count": 30501
+        },
+        "ETH": {
+          "first_payment_ms": 1687478400068,
+          "last_payment_ms": 1797289200046,
+          "last_spot_open_s": 1797285600,
+          "max_jitter_ms": 887645,
+          "min_jitter_ms": 0,
+          "missing_utc": [
+            "2023-07-02T20:00:00Z",
+            "2023-08-23T20:00:00Z",
+            "2024-08-15T13:00:00Z"
+          ],
+          "over_minute": 4,
+          "payment_count": 30501
+        }
+      },
+      "gaps": {
+        "funding_BTC_missing_hours": 3,
+        "funding_ETH_missing_hours": 3,
+        "spot_BTC_missing_hours": 0,
+        "spot_ETH_missing_hours": 0
+      }
+    },
+    "D3": {
+      "BTC": {
+        "max_abs_bps": 27.251370929512,
+        "mean_bps": -9.044778202345496,
+        "n_overlap": 4987,
+        "rmse_bps": 10.388453709609644
+      },
+      "ETH": {
+        "max_abs_bps": 26.456641496886956,
+        "mean_bps": -8.696804597270681,
+        "n_overlap": 4987,
+        "rmse_bps": 9.981168196951783
+      }
+    },
+    "D4_D5": {
+      "limits": "Dated depth and USD open interest enter the next UTC day. Every extension hour carries 3 April 2026. The legacy flag only counts hours more than 48 hours past the last timestamp.",
+      "records": {
+        "BTC_depth": {
+          "extension_carry": 2121,
+          "last_raw": "2026-04-03T00:00:00Z",
+          "latest_age_h": 6143,
+          "legacy_flag": 6095,
+          "prior_date_missing": 6504
+        },
+        "BTC_mid": {
+          "first": "2023-06-23",
+          "last": "2026-04-03",
+          "max_abs_bp": 160.93476297627694,
+          "n": 996,
+          "rmse_bp": 11.468762580676202,
+          "worst_day": "2026-01-31"
+        },
+        "BTC_open_interest": {
+          "extension_carry": 2121,
+          "last_raw": "2026-04-03T00:00:00Z",
+          "latest_age_h": 6143,
+          "legacy_flag": 6095,
+          "prior_date_missing": 6096
+        },
+        "ETH_depth": {
+          "extension_carry": 2121,
+          "last_raw": "2026-04-03T00:00:00Z",
+          "latest_age_h": 6143,
+          "legacy_flag": 6095,
+          "prior_date_missing": 6504
+        },
+        "ETH_mid": {
+          "first": "2023-06-23",
+          "last": "2026-04-03",
+          "max_abs_bp": 278.6662616555735,
+          "n": 996,
+          "rmse_bp": 16.359733206423638,
+          "worst_day": "2026-01-31"
+        },
+        "ETH_open_interest": {
+          "extension_carry": 2121,
+          "last_raw": "2026-04-03T00:00:00Z",
+          "latest_age_h": 6143,
+          "legacy_flag": 6095,
+          "prior_date_missing": 6096
+        }
+      }
+    },
+    "D4_mid": {
+      "BTC": {
+        "first": "2023-06-23",
+        "last": "2026-04-03",
+        "max_abs_bp": 160.93476297627694,
+        "mean_signed_bp": -0.005941792622817432,
+        "n": 996,
+        "rmse_bp": 11.468762580676202,
+        "worst_day": "2026-01-31",
+        "worst_signed_bp": 160.93476297627694
+      },
+      "ETH": {
+        "first": "2023-06-23",
+        "last": "2026-04-03",
+        "max_abs_bp": 278.6662616555735,
+        "mean_signed_bp": -0.15846206277257963,
+        "n": 996,
+        "rmse_bp": 16.359733206423638,
+        "worst_day": "2026-01-31",
+        "worst_signed_bp": 278.6662616555735
+      }
+    },
+    "D6_D7_D9": {
+      "aave_v3_arbitrum_usdc_native": {
+        "available_age_over_24h": 83,
+        "eligible_hours": 30360,
+        "first_eligible_label": "2023-06-29T00:00:00Z",
+        "generic_differs_from_base": 77,
+        "last_source_time": "2026-12-13T23:01:34.234Z",
+        "max_available_age_hours": 39.98051416668627,
+        "missing_base": 0,
+        "nonzero_reward_snapshots": 77,
+        "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+      },
+      "aave_v3_arbitrum_usdce": {
+        "available_age_over_24h": 1152,
+        "eligible_hours": 30504,
+        "first_eligible_label": "2023-06-23T00:00:00Z",
+        "generic_differs_from_base": 0,
+        "last_source_time": "2026-12-13T23:01:34.234Z",
+        "max_available_age_hours": 967.9812744444608,
+        "missing_base": 0,
+        "nonzero_reward_snapshots": 0,
+        "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+      },
+      "ethena_susde": {
+        "available_age_over_24h": 22,
+        "eligible_hours": 24768,
+        "first_eligible_label": "2024-02-17T00:00:00Z",
+        "generic_differs_from_base": 0,
+        "last_source_time": "2026-12-13T23:01:21.463Z",
+        "max_available_age_hours": 31.966333333320087,
+        "missing_base": 0,
+        "nonzero_reward_snapshots": 0,
+        "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+      },
+      "lido_steth": {
+        "available_age_over_24h": 105,
+        "eligible_hours": 30504,
+        "first_eligible_label": "2023-06-23T00:00:00Z",
+        "generic_differs_from_base": 0,
+        "last_source_time": "2026-12-13T23:01:24.084Z",
+        "max_available_age_hours": 34.96424972222911,
+        "missing_base": 0,
+        "nonzero_reward_snapshots": 0,
+        "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+      },
+      "sky_sdai": {
+        "available_age_over_24h": 94,
+        "eligible_hours": 30504,
+        "first_eligible_label": "2023-06-23T00:00:00Z",
+        "generic_differs_from_base": 0,
+        "last_source_time": "2026-12-13T23:01:42.563Z",
+        "max_available_age_hours": 83.96946027775606,
+        "missing_base": 0,
+        "nonzero_reward_snapshots": 0,
+        "note": "Availability of this source. Bridged USDC ceases to be used at native cutover."
+      }
+    },
+    "D8": "DTB3 discount rate with a one-day lag, skipping missing observations. Hold 91 days and convert the return to hourly growth.",
+    "exclusions": [],
+    "inherited_truncations": [
+      {
+        "hours": 4000,
+        "last": "2023-12-06T15:00:00Z",
+        "passed": true,
+        "postings": "b5b214e1ccceff7043e661d4a65e1c8c5296dd46b9875b093febbf2df19c4f98",
+        "state_f": "2f0849e28056cfafe8dea5a61a2fa6932eed0ba5cccfad86b4c278ade866f77f",
+        "state_i": "89c2ff446641c1e6e3f9c80087c9aef0287393e6d933a624defcd9150f666474"
+      },
+      {
+        "hours": 12000,
+        "last": "2024-11-03T23:00:00Z",
+        "passed": true,
+        "postings": "f2a7b3acbfe767a6f8cdf079294246f931ed2da6f12c21d28ad07b7b85009f3f",
+        "state_f": "4ce20818f76b01b120d80c5ec5cda8fe6654ad56ebdd93647ab14e861d1d774e",
+        "state_i": "5da75b5b11cc758b145dd57cf309afcdef3af7058893ada33c69511539fc5e0a"
+      },
+      {
+        "hours": 20000,
+        "last": "2025-10-03T07:00:00Z",
+        "passed": true,
+        "postings": "934351fe1f8f4b5c148c65c533786e61b0e03d0769d7d9b310f9a479388da5fe",
+        "state_f": "c1fc76aceb066ad3917d55fbb954a476593613a55847f949c016d3e3795cfc21",
+        "state_i": "7650dcf0e2b7b26194f5ac722693754c876b7d2145defc281eb851c262ea4d43"
+      },
+      {
+        "hours": 28383,
+        "last": "2026-09-17T14:00:00Z",
+        "passed": true,
+        "postings": "7c66637ff821906bfac5db64f5495edf0b2cded70a98e730c7064677ab97ad4f",
+        "state_f": "0f11f43c151e4a83fbe87cab5fc000aa49df1a9d7a0a5deba80943c85a8bf959",
+        "state_i": "6722cd70535de6fe07aa7b93b44565b69e7eaf96df175c6512d247f3e17b22e9"
+      }
+    ],
+    "normalized_sha256": {
+      "bridge/block_gap_samples.json": "40e75f1f1db1a53b78ec1eda34c07d639a683aad14001151713467fdc2e4ce3d",
+      "bridge/bridge_contract_deployment.json": "c3bef4abc9f2e68328e947ea10e3b9d9706086048f748f0ee1b6f673db89ea7b",
+      "bridge/deposit_credit_lineage_v2.json": "b0faffb3a9bf2341171978af3bd27436c4b551706345911a6b2421e3eee84d43",
+      "census/census.json": "2762bf50e8b5e3b7a03a813b07cf604080a2f3e486a836cf3e4b79b607de7ce2",
+      "coinbase/candles1h_BTCUSD.json": "19c9307f53320247e0d2b24d9a8019698041461f3cf9655c332482e31d3e985c",
+      "coinbase/candles1h_ETHUSD.json": "15aeb42026e74057e03ae81cd10b396866d522dc875d994eed94e21345278bac",
+      "defillama/aave_v3_arbitrum_usdc_native.json": "e501fdaa1f2becb7ca072b155ae1d6e016afaa1bb7d33f0377292da0212b1c5b",
+      "defillama/aave_v3_arbitrum_usdce.json": "5803570e6b7fdfaca39ec5b32012974999c2996f1c7ac7f6df289592adfd07c8",
+      "defillama/ethena_susde.json": "7fb9450a1cf12e75b21f8d8a349315c410fe224bb27647ff85ede2cd75a7cc84",
+      "defillama/lido_steth.json": "70d56e9fa20da9b28e0ea2d0379512ca941de41e84f7a7a34bcb9cc6c47ca846",
+      "defillama/sky_sdai.json": "ce3b0706947fda7f6c3f26dbef70dd035070815bd93a494e12adcdb274581a10",
+      "fred/DTB3.csv": "5cadbc736e6368c0a6e888cbab704d99f99ee0af130a57c4178856b822edd8b0",
+      "hl_docs/D11_fees.html": "f463fc717404100753c84cdb715c145993e5ed87eb9d9cc41af572b3ee5cbc3a",
+      "hl_docs/D11_funding.html": "670a6095e116367b87d44c49a1428f2daae6fe7c209ed98b64041222d5d29831",
+      "hl_docs/D11_liquidations.html": "1357cef6c89b0247ebad9df859f7b0f55e5ccdea711fde4df357a58555d16f44",
+      "hl_docs/D11_margining.html": "ef7ec651d38980f7057d6b0f9d6d1b48fd80f0c0bbb91a27f503207943c5bd3f",
+      "hl_stats/liquidity_by_coin.json": "09a154bdef5aa5120519ec03c335d61a1a4845eed9484d96e3ad8ad3be8a00f6",
+      "hl_stats/open_interest.json": "e5c3ffdb6f03f9f8203ccf20527c47b1acc129bb4acd15f508a3daa6a866d301",
+      "hyperliquid/candles1h_BTC.json": "5c870870f2f1f6936bc319f77055aa92ed7ca6d9793eec7e1d94f6e9cb25f344",
+      "hyperliquid/candles1h_ETH.json": "efde287a653d3acd14005ac12080ca3987c129eed0f12e522029ff796c78ee60",
+      "hyperliquid/funding_BTC.json": "7de4a879fbb5c1481cd7d073fe389110e391dd207830e357ec141b20f6a53803",
+      "hyperliquid/funding_ETH.json": "49731a93b5149fa63295c03beb153e631d61f060d18ddb0b6087933b03cda3b2",
+      "hyperliquid/meta.json": "b0e7ec7e133c4ac4feeaf1a28b61100c2d5494d2976373c958f873886cd8c2ff"
+    },
+    "notice_coverage": {
+      "difference_hours": 22.0,
+      "eligible": 16,
+      "extension_maintenance": 13,
+      "incidents": 10,
+      "inherited": 3,
+      "last_hours": 63,
+      "maintenance": 50,
+      "major_pre_incidents": 2,
+      "official_floor": "2025-07-29T14:00:00Z",
+      "pre_incidents_outside_list": 9,
+      "pre_maintenance": 37,
+      "registered": 17,
+      "registered_anchor": "2025-07-30T12:00:00Z"
+    },
+    "provenance": "Retain inputs/inputs.json, inputs/registry/sources.json, capture records and byte inventories in the pinned private archive.",
+    "reference": "Study 1 private a0f6cee498d64e20919299548440cd5959dad4b1",
+    "replay_sha256": {
+      "DATA_APPENDIX.md": "8af945708446fe9ad1107d32317e0432ba0df2d316543b68ce32e5e560a0e35d",
+      "method/registry.yaml": "e9ca0c972c5dbf8eaee372ec1d27492e2df6724059873cbe3e696b7c2783c12d",
+      "method/rules.json": "77692c8915587f98e2371fc289e2c2d88436df8637d1489701c08f1ff7c51661",
+      "validation/daily_mid_BTC.csv": "26bfbbf11ca84aea7cd443b74eb763b51565690f09776f5daa7c719626636aca",
+      "validation/daily_mid_ETH.csv": "3b1a45a6b1269b2a1513d2fba6821a1d5ae6ec01e2d734dbe82015498bec39ad",
+      "validation/derived.json": "2e111ed3bd5ab14a480e458d4fa4d39757768fef32db267462d316a999cc7460",
+      "validation/event_selection.csv": "75279504a055be97e011e7ec4b3e339016bbb54350513bc236833a3d3db7bafd",
+      "validation/notice_reconciliation.csv": "531c153fec5bac6d444bf70edbe23e33828022fe10b1d0fa527ab10b32c6576b",
+      "validation/panel.json": "ca742a96ef92c28445d0f1e96a9b766af4b64181813c7172b8125c2f923a4fa4",
+      "validation/prefix_tests.json": "1ed1cf4d4813478d8c95d0822e23a6f8ac9a7fc982f93af1591f4eb72129000e",
+      "validation/source_clock.json": "3f24a9c4eac708d33407289d3648076fe465ab99025493be09e8d3b6cea535d1",
+      "validation/timing_seconds.json": "57b0520fb6ac865e823ef986122ed17d70454e689c3a6d618ee5933d430312e3",
+      "validation/vintage_fields.json": "65ff8cc11eabb7d7d7557c426404efca01e2ed0c89db97c9832afcbc870bc9e7",
+      "validation/vintage_hourly.csv.gz": "d01912ca36b37ec97e8755c8491bca171138e590d93544bdc868f354f44cda93"
+    }
+  }
+}
